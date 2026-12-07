@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sajid Mahmud — Beginner Front-End Developer | HTML, CSS, JavaScript</title>
+<meta name="description" content="Sajid Mahmud builds clean, responsive website pages with HTML, CSS and basic JavaScript. Practice portfolio — not client work.">
+<style>
+  :root{--ink:#14213d;--muted:#5b6472;--accent:#0e7c5b;--accent2:#f4a259;--bg:#f7f8fa;--card:#fff;--line:#e4e7ec}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--accent)}
+  header{background:linear-gradient(135deg,#0b3d2e,#0e7c5b);color:#fff;padding:56px 20px 64px;text-align:center}
+  header .avatar{width:96px;height:96px;border-radius:50%;background:var(--accent2);color:#14213d;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;margin:0 auto 16px;border:4px solid rgba(255,255,255,.6)}
+  header h1{font-size:32px;line-height:1.2}
+  header p{opacity:.92;max-width:620px;margin:10px auto 0}
+  header .tag{display:inline-block;margin-top:16px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:14px}
+  nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);text-align:center;padding:12px;z-index:10}
+  nav a{margin:0 12px;text-decoration:none;font-weight:600;color:var(--ink)}
+  nav a:hover{color:var(--accent)}
+  main{max-width:880px;margin:0 auto;padding:32px 20px 56px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px;margin-bottom:24px}
+  h2{font-size:22px;margin-bottom:12px}
+  h2 span{color:var(--accent)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+  .skills li{background:#eef7f2;border:1px solid #cfe8db;color:#0b5c44;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px}
+  .skill-note{color:var(--muted);font-size:14px;margin-top:12px}
+  .project{border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px}
+  .project h3{font-size:18px}
+  .project p{color:var(--muted);margin:6px 0 10px}
+  .project .links a{margin-right:14px;font-weight:600}
+  .badge{display:inline-block;background:#fff3e0;color:#8a5200;border:1px solid #ffd9a0;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin-left:8px;vertical-align:middle}
+  .services{list-style:none}
+  .services li{padding:10px 0;border-bottom:1px solid var(--line)}
+  .services li:last-child{border-bottom:0}
+  .services b{display:block}
+  .services span{color:var(--muted);font-size:14px}
+  .contact a.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:10px;margin:6px 10px 0 0}
+  .contact a.btn.alt{background:#fff;color:var(--accent);border:2px solid var(--accent)}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 40px}
+  @media (max-width:600px){header h1{font-size:26px}section{padding:20px}nav a{margin:0 7px;font-size:14px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="avatar">SM</div>
+  <h1>Sajid Mahmud</h1>
+  <p>Beginner Front-End Developer — I build clean, responsive website pages with HTML, CSS and basic JavaScript.</p>
+  <span class="tag">Dhaka, Bangladesh · Available for small front-end work</span>
+</header>
+<nav>
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#services">Services</a><a href="#contact">Contact</a>
+</nav>
+<main>
+  <section id="about">
+    <h2>About <span>me</span></h2>
+    <p>Hello, I am Sajid Mahmud. I build simple, clean and mobile-friendly website pages. I started learning web design little by little in March 2025, and I keep practising by building real page layouts — landing pages, portfolio pages and small shop pages.</p>
+    <p style="margin-top:10px">I work on the visible front-end only: page layout, colours, text, images, buttons and simple interactions. I keep pages simple, clear and easy to use on a phone.</p>
+    <p style="margin-top:10px;color:var(--muted);font-size:14px">Certificate: Digital Drawing with Photoshop — Grameenphone Academy, 2026.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML</li><li>CSS</li><li>JavaScript (basic)</li><li>Responsive design</li><li>Landing pages</li><li>Portfolio pages</li><li>Website bug fixes</li><li>Front-end design</li>
+    </ul>
+    <p class="skill-note">Beginner level. I do not offer back-end development, databases, WordPress, payment setup or login systems.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects <span class="badge">PRACTICE CONCEPTS — NOT CLIENT WORK</span></h2>
+    <p>These are practice projects I built to learn and show my front-end work. They are not client projects.</p>
+    <div class="project">
+      <h3>Food Shop Website</h3>
+      <p>Multi-page frozen-food shop concept: product catalogue with search and filters, cart and wishlist saved in the browser, gallery, blog, FAQ and outlets pages. HTML, CSS, JavaScript, Bootstrap.</p>
+      <div class="links">
+        <a href="https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/" target="_blank" rel="noopener">Live demo →</a>
+        <a href="https://github.com/sajidmahmud24k-ai/modhumotitriptirdhakur" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </div>
+    <div class="project">
+      <h3>Fresh Food Shop Website</h3>
+      <p>Multi-page fresh-food shop concept: product range by category, cart and wishlist, gallery and FAQ. Checkout composes a WhatsApp order message — no payment on the site. HTML, CSS, JavaScript, Bootstrap.</p>
+      <div class="links">
+        <a href="https://sajidmahmud24k-ai.github.io/proteinhub/" target="_blank" rel="noopener">Live demo →</a>
+        <a href="https://github.com/sajidmahmud24k-ai/proteinhub" target="_blank" rel="noopener">Code on GitHub →</a>
+      </div>
+    </div>
+    <div class="project">
+      <h3>Before / After — Mobile Layout Fix</h3>
+      <p>A small demo showing a broken mobile layout next to the same page fixed: viewport, flexible widths, readable text and a stacked mobile menu.</p>
+      <div class="links">
+        <a href="../before-after-fix/index.html">See the fix demo →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <ul class="services">
+      <li><b>Simple responsive landing page</b><span>One page, up to 3–7 sections, mobile-friendly. From $20.</span></li>
+      <li><b>Simple portfolio / resume page</b><span>About, skills, projects and contact sections. From $15.</span></li>
+      <li><b>HTML / CSS layout &amp; mobile fixes</b><span>One small fix, or up to 3–5 small fixes. From $15.</span></li>
+      <li><b>Small website edits &amp; section design</b><span>Text, colours, buttons, header/footer and simple sections. From $10.</span></li>
+    </ul>
+    <p style="margin-top:12px;color:var(--muted);font-size:14px">Front-end only. Please send your page link, a screenshot, or your files, and describe exactly what you want changed. I check the scope first.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Message me on Fiverr and describe your page or the fix you need. I reply in English and will ask for the details needed to check the scope.</p>
+    <a class="btn" href="https://www.fiverr.com/sajidmahmud24k" target="_blank" rel="noopener">Message me on Fiverr →</a>
+    <a class="btn alt" href="https://github.com/sajidmahmud24k-ai" target="_blank" rel="noopener">GitHub</a>
+  </section>
+</main>
+<footer>© 2026 Sajid Mahmud · Beginner front-end developer · Practice portfolio — projects shown are practice concepts, not client work.</footer>
+</body>
+</html>

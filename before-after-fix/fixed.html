@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- FIXED: viewport meta + fluid, responsive layout -->
+<title>Green Leaf Café — AFTER (fixed)</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,sans-serif;color:#222;background:#fff8ec}
+  .wrap{max-width:960px;margin:0 auto}
+  .nav{background:#2e5e3f;color:#fff;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center}
+  .nav b{margin-right:auto}
+  .nav a{color:#fff;text-decoration:none;font-size:15px}
+  .hero{position:relative}
+  .hero img{width:100%;height:260px;object-fit:cover;display:block;background:#cfe3c8}
+  .hero .text{position:absolute;left:20px;right:20px;bottom:20px;color:#fff;text-shadow:0 2px 6px #000}
+  .hero h1{font-size:clamp(26px,6vw,42px);margin:0}
+  .hero p{font-size:clamp(15px,3.5vw,18px);margin:6px 0 0}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;padding:20px}
+  .card{background:#fff;border:1px solid #ddd;padding:14px;border-radius:10px}
+  .card img{width:100%;height:150px;background:#e8dcc3;display:block;border-radius:6px}
+  .card h3{font-size:20px;margin:12px 0 6px}
+  .card p{font-size:15px;line-height:1.55;margin:0}
+  .order{padding:0 20px 20px;display:flex;flex-wrap:wrap;gap:12px}
+  .order button{background:#2e5e3f;color:#fff;border:0;padding:14px 26px;font-size:16px;border-radius:8px;cursor:pointer}
+  .note{padding:0 20px 20px;font-size:13px;color:#666}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><b>Green Leaf Café</b><a href="#">Home</a><a href="#">Menu</a><a href="#">Gallery</a><a href="#">About</a><a href="#">Contact</a><a href="#">Order Online</a></div>
+  <div class="hero">
+    <img alt="Café hero">
+    <div class="text"><h1>Fresh food, every day</h1><p>Breakfast, lunch and coffee — served warm.</p></div>
+  </div>
+  <div class="cards">
+    <div class="card"><img alt="Breakfast"><h3>Breakfast</h3><p>Eggs, bread, fruit and fresh juice every morning from 8 am.</p></div>
+    <div class="card"><img alt="Lunch"><h3>Lunch</h3><p>Rice, chicken, vegetables and salad — ready in 15 minutes.</p></div>
+    <div class="card"><img alt="Coffee"><h3>Coffee</h3><p>Hot coffee, tea and cold drinks, made fresh to order.</p></div>
+  </div>
+  <div class="order"><button>Order now</button><button>See full menu</button></div>
+  <p class="note">AFTER — the same content, fixed: viewport meta added, max-width instead of fixed 960px, fluid hero image, cards stack in one column on a phone, and buttons wrap instead of overflowing.</p>
+</div>
+</body>
+</html>
