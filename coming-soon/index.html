@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Leaf Fest — Coming Soon</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1c2b1f; background: #f2f7f2; line-height: 1.6; }
+  .hero { background: linear-gradient(135deg, #14532d, #22c55e); color: #fff; text-align: center; padding: 70px 20px 60px; }
+  .hero h1 { font-size: 2.4rem; margin-bottom: 10px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 28px; }
+  .countdown { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 10px; }
+  .box { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.35); border-radius: 12px; padding: 16px 20px; min-width: 84px; }
+  .box span { display: block; font-size: 2rem; font-weight: bold; }
+  .box small { font-size: 0.85rem; letter-spacing: 1px; }
+  section { padding: 50px 20px; max-width: 860px; margin: 0 auto; }
+  h2 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #14532d; }
+  .sub { text-align: center; color: #5f7263; margin-bottom: 30px; }
+  .details { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 22px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); text-align: center; }
+  .card h3 { color: #14532d; margin-bottom: 6px; font-size: 1.1rem; }
+  form { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 520px; margin: 0 auto; }
+  label { display: block; font-weight: bold; margin: 12px 0 4px; }
+  input, textarea { width: 100%; padding: 10px; border: 1px solid #cbd5cb; border-radius: 8px; font-size: 1rem; font-family: inherit; }
+  button { margin-top: 18px; width: 100%; padding: 12px; background: #14532d; color: #fff; border: none; border-radius: 30px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  button:hover { background: #0f3d21; }
+  .form-note { text-align: center; color: #5f7263; font-size: 0.9rem; margin-top: 12px; }
+  #thanks { display: none; text-align: center; color: #14532d; font-weight: bold; margin-top: 16px; }
+  footer { background: #14532d; color: #cdeeda; text-align: center; padding: 20px; font-size: 0.9rem; }
+  .note { font-size: 0.85rem; color: #9db8a5; }
+  @media (max-width: 600px) {
+    .hero h1 { font-size: 1.7rem; }
+    .box span { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>Green Leaf Fest</h1>
+  <p>A one-day community food and craft festival. Good food, local makers, and a green day out for the whole family.</p>
+  <div class="countdown">
+    <div class="box"><span id="days">0</span><small>DAYS</small></div>
+    <div class="box"><span id="hours">0</span><small>HOURS</small></div>
+    <div class="box"><span id="minutes">0</span><small>MINUTES</small></div>
+    <div class="box"><span id="seconds">0</span><small>SECONDS</small></div>
+  </div>
+  <p style="margin-top: 14px;">Opening day: 20 February 2027</p>
+</div>
+
+<section>
+  <h2>Event Details</h2>
+  <p class="sub">Everything you need to know before the day.</p>
+  <div class="details">
+    <div class="card"><h3>Date</h3><p>Saturday, 20 February 2027</p></div>
+    <div class="card"><h3>Time</h3><p>10:00 AM – 8:00 PM</p></div>
+    <div class="card"><h3>Place</h3><p>Community Park, Dhaka</p></div>
+    <div class="card"><h3>Entry</h3><p>Free for everyone</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Stay Updated</h2>
+  <p class="sub">Leave your name and email. We will send one message when tickets open.</p>
+  <form id="notify-form">
+    <label for="name">Your name</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required>
+    <label for="email">Your email</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+    <label for="message">Anything you want to ask? (optional)</label>
+    <textarea id="message" name="message" rows="3" placeholder="Write here..."></textarea>
+    <button type="submit">Notify me</button>
+    <p id="thanks">Thank you! This is a design demo — the form does not send emails.</p>
+  </form>
+  <p class="form-note">This is a front-end design only. The form does not send emails or save data.</p>
+</section>
+
+<footer>
+  <p>Green Leaf Fest — Coming Soon Landing Page</p>
+  <p class="note">Practice concept — not a real client project. Built with HTML, CSS and basic JavaScript.</p>
+</footer>
+
+<script>
+  // Countdown to the event date: 20 February 2027, 10:00 AM (Dhaka time)
+  var eventDate = new Date("2027-02-20T10:00:00+06:00").getTime();
+  function updateCountdown() {
+    var now = new Date().getTime();
+    var distance = eventDate - now;
+    if (distance < 0) {
+      document.getElementById("days").textContent = "0";
+      document.getElementById("hours").textContent = "0";
+      document.getElementById("minutes").textContent = "0";
+      document.getElementById("seconds").textContent = "0";
+      return;
+    }
+    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    document.getElementById("days").textContent = days;
+    document.getElementById("hours").textContent = hours;
+    document.getElementById("minutes").textContent = minutes;
+    document.getElementById("seconds").textContent = seconds;
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  // Demo form: show a thank-you note, do not send anything anywhere.
+  document.getElementById("notify-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("thanks").style.display = "block";
+  });
+</script>
+</body>
+</html>
