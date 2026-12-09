@@ -29,6 +29,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Eid Greeting Landing Page | Eid al-Fitr 2027 — greeting, countdown and event details | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
 | New Year Coming Soon Page | Happy New Year 2027 — countdown to 1 January 2027 and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
 | Product Launch Coming Soon Page | FreshSip water bottle — countdown, features list and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
+| Clinic / Doctor Landing Page | CarePlus Clinic — services, doctors, visiting hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ |
+| Pharmacy Landing Page | Shifa Pharmacy — services, medicine categories and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ |
+| Grocery Shop Landing Page | Fresh Bazaar Grocery — product grid, categories and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
+| Book Shop Landing Page | Boi Ghor Book Shop — book grid, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
+| Flower Shop Landing Page | Phool Bari Flower Shop — product grid, price list and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
 
 ## What to click
 
@@ -50,6 +55,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Eid Greeting:** watch the live countdown to Eid al-Fitr 2027 (expected date) and read the Eid day plan.
 - **New Year Coming Soon:** watch the live countdown to 1 January 2027 and try the notify-me form (design only — it sends nothing).
 - **Product Launch:** watch the live countdown, read the features list, and try the notify-me form (design only — it sends nothing).
+- **Clinic:** check the services and prices, read the doctor cards and visiting hours.
+- **Pharmacy:** check the services and medicine categories, and read the opening hours.
+- **Grocery:** check the product grid and prices, and try the WhatsApp order button (demo button — no real order is placed).
+- **Book Shop:** type in the search box to filter the shelf, and check the book grid and prices.
+- **Flower Shop:** check the flower products and price list, and try the WhatsApp order button (demo button — no real order is placed).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
