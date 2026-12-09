@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rahim Uddin — Freelance Web Designer</title>
+<meta name="description" content="Rahim Uddin, a freelance web designer in Dhaka — skills, project cards and contact. Practice portfolio demo, not client work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e7490'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ffffff'%3ER%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; background: #f0f9ff; line-height: 1.6; }
+  header { background: #0e7490; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #67e8f9; }
+  nav a { color: #cffafe; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #67e8f9; color: #67e8f9; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #0e7490, #06b6d4); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #f59e0b; color: #1f2937; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #fbbf24; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #0e7490; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .skill { max-width: 640px; margin: 0 auto 18px; }
+  .skill-label { display: flex; justify-content: space-between; font-weight: bold; margin-bottom: 6px; }
+  .bar { background: #e5e7eb; border-radius: 10px; height: 16px; overflow: hidden; }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, #0e7490, #06b6d4); border-radius: 10px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card h4 { color: #0e7490; margin-bottom: 6px; }
+  .card .time { font-size: 0.85rem; color: #6b7280; }
+  .card a { color: #0e7490; font-weight: bold; }
+  .note { font-size: 0.85rem; color: #6b7280; text-align: center; margin-top: 14px; }
+  form { max-width: 520px; margin: 0 auto; background: #fff; padding: 26px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  label { display: block; margin-bottom: 6px; font-weight: bold; color: #0e7490; }
+  input, select, textarea { width: 100%; padding: 10px; margin-bottom: 16px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; font-family: inherit; }
+  button[type="submit"] { background: #0e7490; color: #fff; border: none; padding: 12px 26px; border-radius: 30px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  button[type="submit"]:hover { background: #155e75; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  footer { background: #0e7490; color: #e7e5e4; text-align: center; padding: 24px 20px; font-size: 0.9rem; }
+  footer a { color: #cffafe; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.6rem; }
+    .hero { padding: 50px 16px; }
+    .menu-toggle { display: inline-block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Rahim <span>Uddin</span></h1>
+  <button class="menu-toggle" type="button" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
+  <nav>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Hi, I am Rahim — I build clean, simple websites</h2>
+  <p>A freelance web designer in Dhaka. I make small responsive pages for small businesses — landing pages, portfolio pages and small HTML/CSS fixes.</p>
+  <a class="btn" href="#projects">See my work</a>
+  <a class="btn btn-outline" href="#contact">Hire me</a>
+</div>
+
+<section id="skills">
+  <h3>My Skills</h3>
+  <p class="sub">What I can do — honest levels, still learning every day.</p>
+  <div class="skill"><div class="skill-label"><span>HTML</span><span>85%</span></div><div class="bar"><div class="bar-fill" style="width:85%"></div></div></div>
+  <div class="skill"><div class="skill-label"><span>CSS</span><span>80%</span></div><div class="bar"><div class="bar-fill" style="width:80%"></div></div></div>
+  <div class="skill"><div class="skill-label"><span>JavaScript</span><span>60%</span></div><div class="bar"><div class="bar-fill" style="width:60%"></div></div></div>
+  <div class="skill"><div class="skill-label"><span>Responsive Design</span><span>80%</span></div><div class="bar"><div class="bar-fill" style="width:80%"></div></div></div>
+  <div class="skill"><div class="skill-label"><span>Website Bug Fixes</span><span>75%</span></div><div class="bar"><div class="bar-fill" style="width:75%"></div></div></div>
+</section>
+
+<section id="projects">
+  <h3>Projects</h3>
+  <p class="sub">Practice projects — not client work.</p>
+  <div class="services-grid">
+    <div class="card"><h4>Coffee Shop Landing Page</h4><p>A small coffee house page with menu, gallery and opening hours.</p><p class="time">HTML &middot; CSS</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/">View live demo</a></p></div>
+    <div class="card"><h4>Bakery Landing Page</h4><p>A bakery page with a 6-item menu, prices and a WhatsApp order button.</p><p class="time">HTML &middot; CSS</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/">View live demo</a></p></div>
+    <div class="card"><h4>Before / After Mobile Fix</h4><p>One page, broken on mobile — and the same page fixed with clean CSS.</p><p class="time">HTML &middot; CSS &middot; JavaScript</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/">View live demo</a></p></div>
+    <div class="card"><h4>Restaurant Landing Page</h4><p>A restaurant page with menu, hours and contact in one page.</p><p class="time">HTML &middot; CSS</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/">View live demo</a></p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h3>Services &amp; Prices</h3>
+  <p class="sub">Simple, honest prices in taka.</p>
+  <div class="services-grid">
+    <div class="card"><h4>Small HTML/CSS Fix</h4><p>One small layout or mobile problem fixed and checked on phone and desktop.</p><p class="time">Delivery: 1 day</p><p class="price" style="font-weight:bold;color:#0e7490;">From ৳1,500</p></div>
+    <div class="card"><h4>Landing Page</h4><p>A simple one-page landing page for your business, restaurant or cafe.</p><p class="time">Delivery: 3 days</p><p class="price" style="font-weight:bold;color:#0e7490;">From ৳2,000</p></div>
+    <div class="card"><h4>Portfolio Page</h4><p>A simple personal portfolio — about, skills, work and contact in one page.</p><p class="time">Delivery: 2 days</p><p class="price" style="font-weight:bold;color:#0e7490;">From ৳1,500</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Contact</h3>
+  <p class="sub">Tell me about your page — I reply within a few hours.</p>
+  <form onsubmit="document.getElementById('form-note').style.display='block'; return false;">
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="Your name" required>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" required>
+    <label for="work">What do you need?</label>
+    <select id="work">
+      <option>Small HTML/CSS fix</option>
+      <option>Landing page</option>
+      <option>Portfolio page</option>
+      <option>Something else</option>
+    </select>
+    <label for="msg">Your message</label>
+    <textarea id="msg" rows="4" placeholder="Tell me about your page in one or two sentences."></textarea>
+    <button type="submit">Send message</button>
+    <p id="form-note" class="note" style="display:none;">Thank you! This form is design only — it sends nothing.</p>
+  </form>
+</section>
+
+<section class="contact">
+  <h3>Find Me</h3>
+  <p>Rahim Uddin — Freelance Web Designer, Dhaka, Bangladesh</p>
+  <p>Phone: +880 1XXX-XXXXXX (demo number)</p>
+  <p class="note">Rahim Uddin is a fictional freelancer made for this demo — not a real person.</p>
+</section>
+
+<footer>
+  <p>Rahim Uddin — Freelancer Portfolio Demo</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+</body>
+</html>

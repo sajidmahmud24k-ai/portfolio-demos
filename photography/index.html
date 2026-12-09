@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lens &amp; Light Studio — Photography Portfolio</title>
+<meta name="description" content="Lens & Light Studio — a photography portfolio demo with a gallery grid, lightbox, about and contact. Practice concept, not client work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e1b4b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fbbf24'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; background: #fafafa; line-height: 1.6; }
+  header { background: #1e1b4b; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #fbbf24; }
+  nav a { color: #e0e7ff; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fbbf24; color: #fbbf24; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #1e1b4b, #4c1d95); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #fbbf24; color: #1e1b4b; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #fcd34d; }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #1e1b4b; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .tile { border: none; border-radius: 12px; padding: 48px 16px; text-align: center; color: #fff; font-weight: bold; font-size: 1.1rem; min-height: 160px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; cursor: pointer; font-family: inherit; }
+  .tile small { font-weight: normal; font-size: 0.85rem; background: rgba(0,0,0,0.35); padding: 6px 12px; border-radius: 8px; }
+  .tile span { background: rgba(0,0,0,0.35); padding: 8px 14px; border-radius: 8px; }
+  .t1 { background: linear-gradient(135deg, #f59e0b, #d97706); }
+  .t2 { background: linear-gradient(135deg, #0ea5e9, #0369a1); }
+  .t3 { background: linear-gradient(135deg, #10b981, #047857); }
+  .t4 { background: linear-gradient(135deg, #ec4899, #be185d); }
+  .t5 { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+  .t6 { background: linear-gradient(135deg, #f97316, #c2410c); }
+  .t7 { background: linear-gradient(135deg, #14b8a6, #0f766e); }
+  .t8 { background: linear-gradient(135deg, #64748b, #334155); }
+  .note { font-size: 0.85rem; color: #6b7280; text-align: center; margin-top: 14px; }
+  .about-box { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); text-align: center; max-width: 640px; margin: 0 auto; }
+  .about-box p { margin-bottom: 10px; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  /* Lightbox */
+  .lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 100; align-items: center; justify-content: center; flex-direction: column; padding: 20px; }
+  .lightbox.open { display: flex; }
+  .lightbox-box { width: 100%; max-width: 520px; border-radius: 12px; padding: 70px 24px; text-align: center; color: #fff; font-size: 1.4rem; font-weight: bold; }
+  .lightbox p { color: #fff; margin-top: 16px; font-size: 1rem; }
+  .lightbox button { margin-top: 18px; background: #fbbf24; color: #1e1b4b; border: none; padding: 10px 22px; border-radius: 30px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  footer { background: #1e1b4b; color: #e7e5e4; text-align: center; padding: 24px 20px; font-size: 0.9rem; }
+  footer a { color: #e0e7ff; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.6rem; }
+    .hero { padding: 50px 16px; }
+    .menu-toggle { display: inline-block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lens &amp; <span>Light Studio</span></h1>
+  <button class="menu-toggle" type="button" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
+  <nav>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Simple photos, honest moments</h2>
+  <p>A small photography portfolio — portraits, nature and city life, taken with a simple camera and a lot of patience.</p>
+  <a class="btn" href="#gallery">View gallery</a>
+</div>
+
+<section id="gallery">
+  <h3>Gallery</h3>
+  <p class="sub">Click any photo to see it bigger.</p>
+  <div class="gallery-grid">
+    <button class="tile t1" type="button" onclick="openLightbox('Golden Hour Portrait', 't1')"><span>Golden Hour Portrait</span><small>Portrait &middot; Dhaka</small></button>
+    <button class="tile t2" type="button" onclick="openLightbox('River Morning', 't2')"><span>River Morning</span><small>Nature &middot; Buriganga</small></button>
+    <button class="tile t3" type="button" onclick="openLightbox('Green Field', 't3')"><span>Green Field</span><small>Nature &middot; Village</small></button>
+    <button class="tile t4" type="button" onclick="openLightbox('Wedding Smile', 't4')"><span>Wedding Smile</span><small>Event &middot; Dhaka</small></button>
+    <button class="tile t5" type="button" onclick="openLightbox('City Lights', 't5')"><span>City Lights</span><small>Street &middot; Night</small></button>
+    <button class="tile t6" type="button" onclick="openLightbox('Street Food', 't6')"><span>Street Food</span><small>Street &middot; Old Dhaka</small></button>
+    <button class="tile t7" type="button" onclick="openLightbox('Rainy Day', 't7')"><span>Rainy Day</span><small>Street &middot; Monsoon</small></button>
+    <button class="tile t8" type="button" onclick="openLightbox('Quiet Street', 't8')"><span>Quiet Street</span><small>Street &middot; Morning</small></button>
+  </div>
+  <p class="note">Gallery tiles are simple colour panels for this demo — no real photos are used, and no photo here is claimed as anyone's work.</p>
+</section>
+
+<section id="about">
+  <h3>About the Photographer</h3>
+  <p class="sub">A fictional photographer for this demo.</p>
+  <div class="about-box">
+    <p><strong>Rafi Ahmed — Photographer, Dhaka</strong></p>
+    <p>I take simple photos of people, streets and nature. No studio, no big team — just a camera, good light and honest moments.</p>
+    <p>Portrait session: from ৳2,000 &middot; Event coverage: from ৳5,000 &middot; Photo prints: from ৳100</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h3>Contact</h3>
+  <p>Book a portrait or event shoot — message me with the date and place.</p>
+  <p>Phone: +880 1XXX-XXXXXX (demo number)</p>
+  <p class="note">Lens &amp; Light Studio is a fictional studio made for this demo — not a real business.</p>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-box t1" id="lightbox-box">Photo title</div>
+  <p id="lightbox-caption">Click anywhere to close.</p>
+  <button type="button" onclick="closeLightbox()">Close</button>
+</div>
+
+<script>
+  function openLightbox(title, tileClass) {
+    var box = document.getElementById('lightbox-box');
+    box.textContent = title;
+    box.className = 'lightbox-box ' + tileClass;
+    document.getElementById('lightbox-caption').textContent = title + ' — click anywhere to close.';
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { closeLightbox(); }
+  });
+</script>
+
+<footer>
+  <p>Lens &amp; Light Studio — Simple Photography Portfolio</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+</body>
+</html>

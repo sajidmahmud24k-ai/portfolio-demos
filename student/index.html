@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanvir Hasan — Student Portfolio</title>
+<meta name="description" content="Tanvir Hasan, a student in Dhaka — education, skills, practice projects and contact. Practice portfolio demo, not client work.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%236d28d9'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23ffffff'%3ET%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; background: #f5f3ff; line-height: 1.6; }
+  header { background: #6d28d9; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #fde68a; }
+  nav a { color: #ede9fe; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fde68a; color: #fde68a; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #6d28d9, #8b5cf6); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #f59e0b; color: #1f2937; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #fbbf24; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #6d28d9; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card h4 { color: #6d28d9; margin-bottom: 6px; }
+  .card .time { font-size: 0.85rem; color: #6b7280; }
+  .card a { color: #6d28d9; font-weight: bold; }
+  .tag { display: inline-block; background: #ede9fe; color: #6d28d9; border-radius: 20px; padding: 6px 14px; margin: 4px; font-size: 0.9rem; font-weight: bold; }
+  .tags { text-align: center; }
+  .note { font-size: 0.85rem; color: #6b7280; text-align: center; margin-top: 14px; }
+  form { max-width: 520px; margin: 0 auto; background: #fff; padding: 26px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  label { display: block; margin-bottom: 6px; font-weight: bold; color: #6d28d9; }
+  input, textarea { width: 100%; padding: 10px; margin-bottom: 16px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; font-family: inherit; }
+  button[type="submit"] { background: #6d28d9; color: #fff; border: none; padding: 12px 26px; border-radius: 30px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  button[type="submit"]:hover { background: #5b21b6; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  footer { background: #6d28d9; color: #e7e5e4; text-align: center; padding: 24px 20px; font-size: 0.9rem; }
+  footer a { color: #ede9fe; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.6rem; }
+    .hero { padding: 50px 16px; }
+    .menu-toggle { display: inline-block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tanvir <span>Hasan</span></h1>
+  <button class="menu-toggle" type="button" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
+  <nav>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Hi, I am Tanvir — a student learning web design</h2>
+  <p>I am a student in Dhaka, learning HTML, CSS and JavaScript step by step. This page shows what I am learning and the small practice projects I have built.</p>
+  <a class="btn" href="#projects">See my projects</a>
+  <a class="btn btn-outline" href="#contact">Contact me</a>
+</div>
+
+<section id="education">
+  <h3>Education</h3>
+  <p class="sub">My studies so far.</p>
+  <div class="services-grid">
+    <div class="card"><h4>SSC — Science</h4><p>Completed in 2024 with good results in Mathematics and Science.</p><p class="time">2022 – 2024</p></div>
+    <div class="card"><h4>HSC — Science</h4><p>Currently studying — Physics, Chemistry, Biology and ICT.</p><p class="time">2024 – 2026</p></div>
+    <div class="card"><h4>Web Design (Self-Learning)</h4><p>Learning HTML, CSS and JavaScript from books and online practice.</p><p class="time">2025 – Present</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h3>Skills</h3>
+  <p class="sub">What I am learning — honest levels.</p>
+  <div class="tags">
+    <span class="tag">HTML — Learning</span>
+    <span class="tag">CSS — Learning</span>
+    <span class="tag">JavaScript — Beginner</span>
+    <span class="tag">Responsive Design — Beginner</span>
+    <span class="tag">Photoshop — Basic</span>
+    <span class="tag">English — Basic</span>
+    <span class="tag">Bengali — Native</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h3>Projects</h3>
+  <p class="sub">Small practice projects — not client work.</p>
+  <div class="services-grid">
+    <div class="card"><h4>My First Web Page</h4><p>A simple one-page site about my school — headings, lists and links.</p><p class="time">HTML &middot; CSS</p></div>
+    <div class="card"><h4>Coffee Shop Page</h4><p>A small coffee shop landing page with a menu and opening hours.</p><p class="time">HTML &middot; CSS</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/">View live demo</a></p></div>
+    <div class="card"><h4>Coming Soon Page</h4><p>A coming-soon page with a live countdown timer in JavaScript.</p><p class="time">HTML &middot; CSS &middot; JavaScript</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/">View live demo</a></p></div>
+    <div class="card"><h4>Mobile Fix Practice</h4><p>One page, broken on mobile — and the same page fixed with clean CSS.</p><p class="time">HTML &middot; CSS</p><p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/">View live demo</a></p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h3>Contact</h3>
+  <p class="sub">Want to talk about learning web design? Send a message.</p>
+  <form onsubmit="document.getElementById('form-note').style.display='block'; return false;">
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="Your name" required>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="you@example.com" required>
+    <label for="msg">Your message</label>
+    <textarea id="msg" rows="4" placeholder="Say hello, or ask about my projects."></textarea>
+    <button type="submit">Send message</button>
+    <p id="form-note" class="note" style="display:none;">Thank you! This form is design only — it sends nothing.</p>
+  </form>
+</section>
+
+<section class="contact">
+  <h3>Find Me</h3>
+  <p>Tanvir Hasan — Student, Dhaka, Bangladesh</p>
+  <p class="note">Tanvir Hasan is a fictional student made for this demo — not a real person.</p>
+</section>
+
+<footer>
+  <p>Tanvir Hasan — Student Portfolio Demo</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+</body>
+</html>

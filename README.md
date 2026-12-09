@@ -19,6 +19,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Gym & Fitness Landing Page | PowerFit Gym — classes, trainers, timetable and membership plans | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
 | Coffee Shop Landing Page | Cozy Bean Coffee House — menu, gallery, location and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
 | Tailor Shop Landing Page | Stitch & Style Tailor — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
+| Mobile Repair Shop Landing Page | FixFone Mobile Care — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/ |
+| Tutoring Landing Page | Bright Future Coaching — subjects, fees, class times and admission form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/ |
+| Photography Portfolio | Lens & Light Studio — gallery grid, lightbox, about and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
+| Freelancer Portfolio Demo v2 | Rahim Uddin — skill bars, project cards and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
+| Student Portfolio Demo | Tanvir Hasan — education, skills, projects and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
 
 ## What to click
 
@@ -30,6 +35,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Gym:** check the classes and membership plans, and try the join form (design only — it sends nothing).
 - **Coffee Shop:** check the menu and gallery, and read the location and opening hours.
 - **Tailor Shop:** check the services and price list, and try the order form (design only — it sends nothing).
+- **Mobile Repair Shop:** check the services and price list, and try the booking form (design only — it sends nothing).
+- **Tutoring:** check the subjects and fees, and try the admission form (design only — it sends nothing).
+- **Photography:** click any gallery tile to open the lightbox, and press Escape or click Close to close it.
+- **Freelancer Portfolio v2:** check the skill bars and project cards, and try the contact form (design only — it sends nothing).
+- **Student Portfolio:** check the education, skills and projects, and try the contact form (design only — it sends nothing).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
