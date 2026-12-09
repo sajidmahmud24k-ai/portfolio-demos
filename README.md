@@ -1,0 +1,40 @@
+# Sajid Mahmud — Practice Demos
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
+
+Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
+
+## Live demos
+
+| Demo | What it is | Live link |
+|---|---|---|
+| Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ |
+| Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ |
+| Personal Portfolio Page | My own portfolio page — about, skills, projects, services | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ |
+| Before / After Fix Demo | One café page, broken on mobile — and the same page fixed | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ |
+| Restaurant Landing Page | Sunrise Café — menu, hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
+| Coming Soon Page | Green Leaf Fest — countdown and notify-me form | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
+| Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
+
+## What to click
+
+- **Food Shop / Fresh Food Shop:** use the search and filters on the shop page, add items to the cart and wishlist, open the gallery, blog and FAQ pages.
+- **Portfolio Page:** scroll through About, Skills, Projects and Services, and open the project live demos.
+- **Before / After Fix:** scroll inside each phone frame to compare the broken page with the fixed page, then read the 5 fixes listed below the frames.
+- **Restaurant / Bakery:** open the menu, check the opening hours, and try the WhatsApp order button (demo button — no real order is placed).
+- **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
+
+## Tools used
+
+HTML5, CSS3, JavaScript
+
+## What I learned
+
+Building these demos taught me clean page layout, mobile-first responsive design, and how to fix the small layout problems that break a page on a phone.
+
+## Find me
+
+- Fiverr: https://www.fiverr.com/sajidmahmud24k
+- Contra: https://contra.com/sajid_mahmoud_tm3mitts/work
+- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-148ba0454
+- GitHub: https://github.com/sajidmahmud24k-ai
