@@ -15,6 +15,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Restaurant Landing Page | Sunrise Café — menu, hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
 | Coming Soon Page | Green Leaf Fest — countdown and notify-me form | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
 | Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
+| Barber Shop Landing Page | Sharp Cut Barber Shop — services, prices and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
 
 ## What to click
 
@@ -22,6 +23,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Portfolio Page:** scroll through About, Skills, Projects and Services, and open the project live demos.
 - **Before / After Fix:** scroll inside each phone frame to compare the broken page with the fixed page, then read the 5 fixes listed below the frames.
 - **Restaurant / Bakery:** open the menu, check the opening hours, and try the WhatsApp order button (demo button — no real order is placed).
+- **Barber Shop:** check the services and price list, and try the booking form (design only — it sends nothing).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
