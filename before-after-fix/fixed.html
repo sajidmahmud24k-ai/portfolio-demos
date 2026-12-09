@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- FIXED: viewport meta + fluid, responsive layout -->
+<!--
+  FIXES — the same page as broken.html, fixed. The 5 fixes are:
+  1. Added the viewport meta tag — phones show the page at its real width.
+  2. Fixed width → max-width — .wrap is max-width: 960px and shrinks on small screens.
+  3. Fluid images — hero and card images are width: 100%, so they never run off-screen.
+  4. Cards stack on mobile — the three fixed 300px columns became a responsive grid, one column on a phone.
+  5. Menu and buttons wrap — the nav uses flex-wrap and the buttons wrap, so nothing overlaps or gets cut off.
+-->
 <title>Green Leaf Café — AFTER (fixed)</title>
 <style>
   *{box-sizing:border-box}
@@ -25,6 +32,8 @@
   .order{padding:0 20px 20px;display:flex;flex-wrap:wrap;gap:12px}
   .order button{background:#2e5e3f;color:#fff;border:0;padding:14px 26px;font-size:16px;border-radius:8px;cursor:pointer}
   .note{padding:0 20px 20px;font-size:13px;color:#666}
+  footer{text-align:center;font-size:12px;color:#666;padding:16px 20px}
+  footer a{color:#2e5e3f}
 </style>
 </head>
 <body>
@@ -42,5 +51,6 @@
   <div class="order"><button>Order now</button><button>See full menu</button></div>
   <p class="note">AFTER — the same content, fixed: viewport meta added, max-width instead of fixed 960px, fluid hero image, cards stack in one column on a phone, and buttons wrap instead of overflowing.</p>
 </div>
+<footer>Practice concept — not client work. <a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a> · <a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> · <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> · <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></footer>
 </body>
 </html>
