@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 — Coming Soon</title>
+<meta name="description" content="Happy New Year 2027! A fictional coming-soon page with a live countdown to 1 January 2027 and a notify-me form.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231e3a8a'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fbbf24'%3EN%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #23272e; background: #f4f5f7; line-height: 1.6; }
+  header { background: #1e3a8a; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #fbbf24; }
+  nav a { color: #dbeafe; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fbbf24; color: #fbbf24; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #fbbf24; color: #1e3a8a; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #fcd34d; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); }
+  .countdown { display: flex; justify-content: center; gap: 14px; margin: 26px 0 6px; flex-wrap: wrap; }
+  .count-box { background: rgba(255,255,255,0.18); border-radius: 12px; padding: 14px 18px; min-width: 84px; }
+  .count-box b { display: block; font-size: 1.8rem; }
+  .count-box span { font-size: 0.85rem; }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #1e3a8a; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card h4 { color: #1e3a8a; margin-bottom: 6px; }
+  .form-box { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 520px; margin: 0 auto; }
+  .form-box label { display: block; font-weight: bold; margin: 14px 0 4px; color: #1e3a8a; }
+  .form-box input { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; font-family: inherit; }
+  .form-box button { width: 100%; margin-top: 20px; border: none; cursor: pointer; font-size: 1rem; }
+  .note { font-size: 0.85rem; color: #8a7a6a; text-align: center; margin-top: 14px; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  footer { background: #1e3a8a; color: #dbeafe; text-align: center; padding: 24px 20px; font-size: 0.9rem; }
+  footer a { color: #eff6ff; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.6rem; }
+    .hero { padding: 50px 16px; }
+    .menu-toggle { display: inline-block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Happy <span>New Year</span> 2027</h1>
+  <button class="menu-toggle" type="button" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
+  <nav>
+    <a href="#countdown">Countdown</a>
+    <a href="#plans">New Year Plans</a>
+    <a href="#notify">Notify Me</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="countdown">
+  <h2>Happy New Year 2027!</h2>
+  <p>A brand new year is almost here — new hopes, new plans and new beginnings. The countdown has started.</p>
+  <div class="countdown">
+    <div class="count-box"><b id="cd-days">--</b><span>Days</span></div>
+    <div class="count-box"><b id="cd-hours">--</b><span>Hours</span></div>
+    <div class="count-box"><b id="cd-mins">--</b><span>Minutes</span></div>
+    <div class="count-box"><b id="cd-secs">--</b><span>Seconds</span></div>
+  </div>
+  <a class="btn" href="#notify">Notify me at midnight</a>
+  <a class="btn btn-outline" href="#plans">See New Year plans</a>
+</div>
+
+<section id="plans">
+  <h3>New Year Plans</h3>
+  <p class="sub">Three simple ways to start 2027 well.</p>
+  <div class="grid">
+    <div class="card"><h4>Set one small goal</h4><p>Pick one thing to learn or finish in January — small goals are easier to keep.</p></div>
+    <div class="card"><h4>Celebrate with family</h4><p>Cook a special meal, call your loved ones and welcome the year together.</p></div>
+    <div class="card"><h4>Start fresh</h4><p>Clean your room, organise your desk and start the year with a clear mind.</p></div>
+  </div>
+</section>
+
+<section id="notify">
+  <h3>Get Notified at Midnight</h3>
+  <p class="sub">Leave your email and we will send you a New Year greeting at midnight.</p>
+  <form class="form-box" onsubmit="return false;">
+    <label for="email">Your email</label>
+    <input id="email" type="email" placeholder="you@example.com" autocomplete="off">
+    <button class="btn" type="submit">Notify me</button>
+  </form>
+  <p class="note">Notify form is design only — it sends nothing and no email is collected.</p>
+</section>
+
+<section id="contact" class="contact">
+  <h3>Contact</h3>
+  <p class="sub">Send your New Year wishes.</p>
+  <p>Email: hello@example.com (demo address)</p>
+  <p>Phone: +880 1XXX-XXXXXX (demo number)</p>
+  <p class="note">This is a coming-soon demo page — not a real event or organisation.</p>
+</section>
+
+<footer>
+  <p>Happy New Year 2027 — Coming Soon Page</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+
+<script>
+  var target = new Date("2027-01-01T00:00:00+06:00").getTime();
+  function tick() {
+    var diff = target - Date.now();
+    if (diff < 0) diff = 0;
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    document.getElementById("cd-days").textContent = d;
+    document.getElementById("cd-hours").textContent = h;
+    document.getElementById("cd-mins").textContent = m;
+    document.getElementById("cd-secs").textContent = s;
+  }
+  tick();
+  setInterval(tick, 1000);
+</script>
+</body>
+</html>

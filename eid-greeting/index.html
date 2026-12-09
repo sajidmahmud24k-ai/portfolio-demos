@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eid Mubarak — Eid al-Fitr 2027 Greeting</title>
+<meta name="description" content="Eid Mubarak! A fictional Eid al-Fitr 2027 greeting page with countdown and event details. Eid is expected on 10 March 2027 in Bangladesh (9 March by the Umm al-Qura calendar) — the exact day is confirmed by moon sighting.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314532d'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fbbf24'%3EE%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #23272e; background: #f0fdf4; line-height: 1.6; }
+  header { background: #14532d; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #fbbf24; }
+  nav a { color: #dcfce7; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fbbf24; color: #fbbf24; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #14532d, #22c55e); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #fbbf24; color: #14532d; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #fcd34d; }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid #fff; }
+  .btn-outline:hover { background: rgba(255,255,255,0.15); }
+  .countdown { display: flex; justify-content: center; gap: 14px; margin: 26px 0 6px; flex-wrap: wrap; }
+  .count-box { background: rgba(255,255,255,0.18); border-radius: 12px; padding: 14px 18px; min-width: 84px; }
+  .count-box b { display: block; font-size: 1.8rem; }
+  .count-box span { font-size: 0.85rem; }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #14532d; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card h4 { color: #14532d; margin-bottom: 6px; }
+  .card .time { font-size: 0.85rem; color: #6b7280; }
+  .details { background: #fff; border-radius: 12px; padding: 26px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); max-width: 640px; margin: 0 auto; }
+  .details p { margin-bottom: 10px; }
+  .note { font-size: 0.85rem; color: #8a7a6a; text-align: center; margin-top: 14px; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  footer { background: #14532d; color: #dcfce7; text-align: center; padding: 24px 20px; font-size: 0.9rem; }
+  footer a { color: #f0fdf4; }
+  footer p { margin-bottom: 8px; }
+  @media (max-width: 600px) {
+    .hero h2 { font-size: 1.6rem; }
+    .hero { padding: 50px 16px; }
+    .menu-toggle { display: inline-block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    section { padding: 36px 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Eid <span>Mubarak</span></h1>
+  <button class="menu-toggle" type="button" onclick="document.querySelector('nav').classList.toggle('open')">Menu</button>
+  <nav>
+    <a href="#greeting">Greeting</a>
+    <a href="#details">Eid Day</a>
+    <a href="#ramadan">Ramadan</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Eid Mubarak!</h2>
+  <p>Eid al-Fitr 2027 is coming — the festival after the holy month of Ramadan. Expected on Wednesday, 10 March 2027 in Bangladesh.</p>
+  <div class="countdown" id="countdown">
+    <div class="count-box"><b id="cd-days">--</b><span>Days</span></div>
+    <div class="count-box"><b id="cd-hours">--</b><span>Hours</span></div>
+    <div class="count-box"><b id="cd-mins">--</b><span>Minutes</span></div>
+    <div class="count-box"><b id="cd-secs">--</b><span>Seconds</span></div>
+  </div>
+  <p class="note" style="color:#dcfce7;">Expected date: 10 March 2027 in Bangladesh (9 March by the Umm al-Qura calendar). The exact day is confirmed by moon sighting.</p>
+  <a class="btn" href="#details">Eid day plan</a>
+  <a class="btn btn-outline" href="#ramadan">About Ramadan</a>
+</div>
+
+<section id="greeting">
+  <h3>Eid Mubarak to You and Your Family</h3>
+  <p class="sub">May this Eid bring happiness, peace and good health to your home.</p>
+  <div class="grid">
+    <div class="card"><h4>Meet &amp; Greet</h4><p>Visit family and friends, share sweets and hug each other with love.</p><p class="time">All day</p></div>
+    <div class="card"><h4>Eidi for Children</h4><p>Give small gifts and money to the children — their smiles make the day.</p><p class="time">Morning onwards</p></div>
+    <div class="card"><h4>Feast Together</h4><p>Sheer khurma, biryani and sweets — a big family lunch after prayer.</p><p class="time">After Eid prayer</p></div>
+  </div>
+</section>
+
+<section id="details">
+  <h3>Eid Day Details</h3>
+  <p class="sub">The plan for Eid al-Fitr 2027 (expected date).</p>
+  <div class="details">
+    <p><strong>Eid day:</strong> Wednesday, 10 March 2027 (expected in Bangladesh — confirmed by moon sighting)</p>
+    <p><strong>Eid prayer:</strong> 7:30 AM at the local mosque and Eidgah</p>
+    <p><strong>Family lunch:</strong> 1:00 PM at home, with the whole family</p>
+    <p><strong>Evening:</strong> Visit relatives, share sweets and take photos together</p>
+    <p><strong>Zakat al-Fitr:</strong> Give it before the Eid prayer, so everyone can celebrate</p>
+  </div>
+</section>
+
+<section id="ramadan">
+  <h3>About Ramadan 2027</h3>
+  <p class="sub">The month before Eid.</p>
+  <div class="details">
+    <p><strong>Ramadan begins:</strong> expected Monday, 8 February 2027</p>
+    <p><strong>Last fast:</strong> expected Monday, 8 March or Tuesday, 9 March 2027</p>
+    <p><strong>Eid al-Fitr:</strong> 1 Shawwal 1448 AH — expected 9 March (Umm al-Qura) or 10 March (Bangladesh)</p>
+    <p>Ramadan is the holy month of fasting, prayer and giving. Eid al-Fitr marks its end, when Muslims celebrate breaking the fast together.</p>
+    <p class="note">All dates are expected dates based on the Islamic lunar calendar — the exact day depends on moon sighting.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h3>Contact</h3>
+  <p class="sub">Send your Eid greetings.</p>
+  <p>Phone: +880 1XXX-XXXXXX (demo number)</p>
+  <p>Email: hello@example.com (demo address)</p>
+  <p class="note">This is a greeting demo page — not a real event or organisation.</p>
+</section>
+
+<footer>
+  <p>Eid Mubarak — Eid al-Fitr 2027 Greeting Page</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+
+<script>
+  var target = new Date("2027-03-10T00:00:00+06:00").getTime();
+  function tick() {
+    var diff = target - Date.now();
+    if (diff < 0) diff = 0;
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    document.getElementById("cd-days").textContent = d;
+    document.getElementById("cd-hours").textContent = h;
+    document.getElementById("cd-mins").textContent = m;
+    document.getElementById("cd-secs").textContent = s;
+  }
+  tick();
+  setInterval(tick, 1000);
+</script>
+</body>
+</html>

@@ -24,6 +24,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Photography Portfolio | Lens & Light Studio — gallery grid, lightbox, about and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
 | Freelancer Portfolio Demo v2 | Rahim Uddin — skill bars, project cards and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
 | Student Portfolio Demo | Tanvir Hasan — education, skills, projects and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
+| Event Invitation Page | Dhaka Spring Fest 2027 — date, venue, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ |
+| Wedding Invitation Page | Arif &amp; Nusrat — couple, details, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ |
+| Eid Greeting Landing Page | Eid al-Fitr 2027 — greeting, countdown and event details | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
+| New Year Coming Soon Page | Happy New Year 2027 — countdown to 1 January 2027 and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
+| Product Launch Coming Soon Page | FreshSip water bottle — countdown, features list and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
 
 ## What to click
 
@@ -40,6 +45,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Photography:** click any gallery tile to open the lightbox, and press Escape or click Close to close it.
 - **Freelancer Portfolio v2:** check the skill bars and project cards, and try the contact form (design only — it sends nothing).
 - **Student Portfolio:** check the education, skills and projects, and try the contact form (design only — it sends nothing).
+- **Event Invitation:** watch the live countdown, read the date and venue, and try the RSVP form (design only — it sends nothing).
+- **Wedding Invitation:** watch the live countdown, read the couple and wedding details, and try the RSVP form (design only — it sends nothing).
+- **Eid Greeting:** watch the live countdown to Eid al-Fitr 2027 (expected date) and read the Eid day plan.
+- **New Year Coming Soon:** watch the live countdown to 1 January 2027 and try the notify-me form (design only — it sends nothing).
+- **Product Launch:** watch the live countdown, read the features list, and try the notify-me form (design only — it sends nothing).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
