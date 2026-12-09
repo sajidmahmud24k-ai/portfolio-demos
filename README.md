@@ -17,6 +17,8 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
 | Barber Shop Landing Page | Sharp Cut Barber Shop — services, prices and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
 | Gym & Fitness Landing Page | PowerFit Gym — classes, trainers, timetable and membership plans | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
+| Coffee Shop Landing Page | Cozy Bean Coffee House — menu, gallery, location and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
+| Tailor Shop Landing Page | Stitch & Style Tailor — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
 
 ## What to click
 
@@ -26,6 +28,8 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Restaurant / Bakery:** open the menu, check the opening hours, and try the WhatsApp order button (demo button — no real order is placed).
 - **Barber Shop:** check the services and price list, and try the booking form (design only — it sends nothing).
 - **Gym:** check the classes and membership plans, and try the join form (design only — it sends nothing).
+- **Coffee Shop:** check the menu and gallery, and read the location and opening hours.
+- **Tailor Shop:** check the services and price list, and try the order form (design only — it sends nothing).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
