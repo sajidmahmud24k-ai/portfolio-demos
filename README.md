@@ -34,6 +34,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Grocery Shop Landing Page | Fresh Bazaar Grocery — product grid, categories and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
 | Book Shop Landing Page | Boi Ghor Book Shop — book grid, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
 | Flower Shop Landing Page | Phool Bari Flower Shop — product grid, price list and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
+| Electronics Shop Landing Page | TechZone Electronics — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ |
+| Fashion Boutique Landing Page | Rangdhonu Fashion House — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ |
+| Travel Agency Landing Page | Dhaka Travels — destination cards, packages and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
+| Hotel / Guest House Landing Page | Green View Guest House — room cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
+| Real Estate Landing Page | Dhaka Homes — property cards, price list and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
 
 ## What to click
 
@@ -60,6 +65,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Grocery:** check the product grid and prices, and try the WhatsApp order button (demo button — no real order is placed).
 - **Book Shop:** type in the search box to filter the shelf, and check the book grid and prices.
 - **Flower Shop:** check the flower products and price list, and try the WhatsApp order button (demo button — no real order is placed).
+- **Electronics Shop:** check the product grid and prices, and read the categories.
+- **Fashion Boutique:** check the collection and prices, and read the categories.
+- **Travel Agency:** check the destination cards and packages, and try the contact form (design only — it sends nothing).
+- **Hotel / Guest House:** check the room cards and price list, and try the booking form (design only — it sends nothing).
+- **Real Estate:** check the property cards and price list, and try the contact form (design only — it sends nothing).
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
