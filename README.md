@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-49 live demos (updated 2026-12-10).
+61 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -60,6 +60,18 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Contact Page | Green Leaf Office (fictional) — form design, map placeholder and contact details | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
 | About Page | Bright Team (fictional) — story, team cards and values list | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
 | Services Page | SmartCare Services (fictional) — 6 service cards with icons and short text | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
+| Gallery Page | Rang Gallery (fictional) — image grid with lightbox and JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/ |
+| Testimonial Page | Happy Words (fictional) — 3 testimonial cards with fictional names | https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/ |
+| 404 Error Page | Lost Page (fictional) — friendly message, home button and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/ |
+| Thank-You Page | Thank You (fictional) — confirmation message, next steps and home button | https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/ |
+| Login Page Design | Demo Login (fictional) — form design only, visual only, no real login | https://sajidmahmud24k-ai.github.io/portfolio-demos/login/ |
+| Signup Page Design | Demo Signup (fictional) — form design only, visual only, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/ |
+| Checkout Page Design | Demo Checkout (fictional) — order summary, form design only, no real payment | https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/ |
+| Cart Page | Demo Cart (fictional) — cart items, quantity buttons, total, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/ |
+| Wishlist Page | Demo Wishlist (fictional) — saved items grid, remove button, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/ |
+| Search Results Page | Demo Search (fictional) — search box, result cards and filters design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
+| Product Detail Page | Demo Shop (fictional) — image, price, description and add-to-cart button design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
+| Blog Post Page | Dhaka Stories (fictional) — title, author, date, paragraphs and related posts | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
 
 ## What to click
 
@@ -96,6 +108,18 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Blog Homepage:** type in the search box to filter the posts, and check the post cards and categories.
 - **News Homepage:** check the headline grid and categories — headlines are fictional, not real news.
 - **Recipe Page:** check the ingredients table, cooking steps and cooking time.
+- **Gallery:** click any tile to open the lightbox, and press Escape or click Close to close it.
+- **Testimonial:** read the 3 fictional testimonial cards — they are labelled practice, not real reviews.
+- **404 Error Page:** read the friendly message, try the search box (design only) and use the home button.
+- **Thank-You Page:** read the confirmation message and the next steps, then use the home button.
+- **Login Page:** check the login form — visual only, no real login; do not enter a real password.
+- **Signup Page:** check the signup form — visual only, no real signup.
+- **Checkout Page:** check the order summary and the form — design only, no real payment.
+- **Cart Page:** press the + and − buttons to change quantities and watch the total update (saved in localStorage).
+- **Wishlist Page:** press Remove to take an item out (saved in localStorage).
+- **Search Results Page:** type in the search box to filter the result cards.
+- **Product Detail Page:** read the price and description, and try the add-to-cart button (design only).
+- **Blog Post Page:** read the post and the related posts.
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
