@@ -1,88 +1,11 @@
-# Sajid Mahmud — Practice Demos
+# Demos #831–835
 
-[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
+Practice concepts — not client work.
 
-Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
-
-## Live demos
-
-| Demo | What it is | Live link |
-|---|---|---|
-| Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ |
-| Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ |
-| Personal Portfolio Page | My own portfolio page — about, skills, projects, services | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ |
-| Before / After Fix Demo | One café page, broken on mobile — and the same page fixed | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ |
-| Restaurant Landing Page | Sunrise Café — menu, hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
-| Coming Soon Page | Green Leaf Fest — countdown and notify-me form | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
-| Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
-| Barber Shop Landing Page | Sharp Cut Barber Shop — services, prices and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
-| Gym & Fitness Landing Page | PowerFit Gym — classes, trainers, timetable and membership plans | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
-| Coffee Shop Landing Page | Cozy Bean Coffee House — menu, gallery, location and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
-| Tailor Shop Landing Page | Stitch & Style Tailor — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
-| Mobile Repair Shop Landing Page | FixFone Mobile Care — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/ |
-| Tutoring Landing Page | Bright Future Coaching — subjects, fees, class times and admission form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/ |
-| Photography Portfolio | Lens & Light Studio — gallery grid, lightbox, about and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
-| Freelancer Portfolio Demo v2 | Rahim Uddin — skill bars, project cards and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
-| Student Portfolio Demo | Tanvir Hasan — education, skills, projects and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
-| Event Invitation Page | Dhaka Spring Fest 2027 — date, venue, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ |
-| Wedding Invitation Page | Arif &amp; Nusrat — couple, details, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ |
-| Eid Greeting Landing Page | Eid al-Fitr 2027 — greeting, countdown and event details | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
-| New Year Coming Soon Page | Happy New Year 2027 — countdown to 1 January 2027 and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
-| Product Launch Coming Soon Page | FreshSip water bottle — countdown, features list and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
-| Clinic / Doctor Landing Page | CarePlus Clinic — services, doctors, visiting hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ |
-| Pharmacy Landing Page | Shifa Pharmacy — services, medicine categories and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ |
-| Grocery Shop Landing Page | Fresh Bazaar Grocery — product grid, categories and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
-| Book Shop Landing Page | Boi Ghor Book Shop — book grid, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
-| Flower Shop Landing Page | Phool Bari Flower Shop — product grid, price list and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
-| Electronics Shop Landing Page | TechZone Electronics — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ |
-| Fashion Boutique Landing Page | Rangdhonu Fashion House — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ |
-| Travel Agency Landing Page | Dhaka Travels — destination cards, packages and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
-| Hotel / Guest House Landing Page | Green View Guest House — room cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
-| Real Estate Landing Page | Dhaka Homes — property cards, price list and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
-
-## What to click
-
-- **Food Shop / Fresh Food Shop:** use the search and filters on the shop page, add items to the cart and wishlist, open the gallery, blog and FAQ pages.
-- **Portfolio Page:** scroll through About, Skills, Projects and Services, and open the project live demos.
-- **Before / After Fix:** scroll inside each phone frame to compare the broken page with the fixed page, then read the 5 fixes listed below the frames.
-- **Restaurant / Bakery:** open the menu, check the opening hours, and try the WhatsApp order button (demo button — no real order is placed).
-- **Barber Shop:** check the services and price list, and try the booking form (design only — it sends nothing).
-- **Gym:** check the classes and membership plans, and try the join form (design only — it sends nothing).
-- **Coffee Shop:** check the menu and gallery, and read the location and opening hours.
-- **Tailor Shop:** check the services and price list, and try the order form (design only — it sends nothing).
-- **Mobile Repair Shop:** check the services and price list, and try the booking form (design only — it sends nothing).
-- **Tutoring:** check the subjects and fees, and try the admission form (design only — it sends nothing).
-- **Photography:** click any gallery tile to open the lightbox, and press Escape or click Close to close it.
-- **Freelancer Portfolio v2:** check the skill bars and project cards, and try the contact form (design only — it sends nothing).
-- **Student Portfolio:** check the education, skills and projects, and try the contact form (design only — it sends nothing).
-- **Event Invitation:** watch the live countdown, read the date and venue, and try the RSVP form (design only — it sends nothing).
-- **Wedding Invitation:** watch the live countdown, read the couple and wedding details, and try the RSVP form (design only — it sends nothing).
-- **Eid Greeting:** watch the live countdown to Eid al-Fitr 2027 (expected date) and read the Eid day plan.
-- **New Year Coming Soon:** watch the live countdown to 1 January 2027 and try the notify-me form (design only — it sends nothing).
-- **Product Launch:** watch the live countdown, read the features list, and try the notify-me form (design only — it sends nothing).
-- **Clinic:** check the services and prices, read the doctor cards and visiting hours.
-- **Pharmacy:** check the services and medicine categories, and read the opening hours.
-- **Grocery:** check the product grid and prices, and try the WhatsApp order button (demo button — no real order is placed).
-- **Book Shop:** type in the search box to filter the shelf, and check the book grid and prices.
-- **Flower Shop:** check the flower products and price list, and try the WhatsApp order button (demo button — no real order is placed).
-- **Electronics Shop:** check the product grid and prices, and read the categories.
-- **Fashion Boutique:** check the collection and prices, and read the categories.
-- **Travel Agency:** check the destination cards and packages, and try the contact form (design only — it sends nothing).
-- **Hotel / Guest House:** check the room cards and price list, and try the booking form (design only — it sends nothing).
-- **Real Estate:** check the property cards and price list, and try the contact form (design only — it sends nothing).
-- **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
-
-## Tools used
-
-HTML5, CSS3, JavaScript
-
-## What I learned
-
-Building these demos taught me clean page layout, mobile-first responsive design, and how to fix the small layout problems that break a page on a phone.
-
-## Find me
-
-- Fiverr: https://www.fiverr.com/sajidmahmud24k
-- Contra: https://contra.com/sajid_mahmoud_tm3mitts/work
-- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-148ba0454
-- GitHub: https://github.com/sajidmahmud24k-ai
+| Demo | Live link |
+|---|---|
+| Dhaka Ride Car Rental | https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/ |
+| QuickBite Food Delivery | https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/ |
+| FreshSip Juice Bar | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
+| Cha Adda Tea Stall | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
+| Noorani Mosque & Madrasa | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
