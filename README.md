@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-73 live demos (updated 2026-12-10).
+88 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -84,6 +84,21 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Gift Shop Landing Page | Upahar Gift Shop (fictional) — product grid, categories and WhatsApp button (demo button) | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
 | Sports Club Landing Page | Dhaka Stars Sports Club (fictional) — teams, schedule and membership form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
 | Music Band Landing Page | Sur Band (fictional) — band photo placeholder, songs list, events and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
+| Dance Academy Landing Page | Nritya Academy — classes, fees, schedule and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ |
+| Driving School Landing Page | Safe Drive Driving School — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ |
+| Computer Training Centre Landing Page | TechSkill Computer Training Centre — courses, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ |
+| Language Learning Landing Page | Bhasha Shikhi Language Academy — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/ |
+| Yoga Studio Landing Page | Shanti Yoga Studio — classes, schedule, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/ |
+| Salon / Beauty Parlour Landing Page | Rupkotha Salon & Beauty Parlour — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/ |
+| Cleaning Service Landing Page | CleanHome Cleaning Service — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/ |
+| Plumbing Service Landing Page | FastFix Plumbing Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/ |
+| Electrician Service Landing Page | BrightLight Electrician Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/ |
+| Moving Service Landing Page | EasyMove Moving Service — services, price list and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/ |
+| Laundry Service Landing Page | FreshWash Laundry Service — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/ |
+| Catering Service Landing Page | Shahi Catering Service — menu, packages and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/ |
+| Photography Service Landing Page | LensKotha Photography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
+| Videography Service Landing Page | ChobiGhor Videography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
+| Event Management Landing Page | Utsab Event Management — services, past events and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
 
 ## What to click
 
@@ -161,3 +176,18 @@ Building these demos taught me clean page layout, mobile-first responsive design
 - **Gift Shop:** check the product grid and try the WhatsApp button (demo button — no real order is placed).
 - **Sports Club:** check the teams and schedule, and try the membership form (design only — it sends nothing).
 - **Music Band:** read the songs list and events — the band photo is a colour panel placeholder, no real photo.
+- **Dance Academy:** check the classes, fees and schedule, and try the contact form (design only — it sends nothing).
+- **Driving School:** check the courses and fees, and try the contact form (design only — it sends nothing).
+- **Computer Training Centre:** check the courses and fees, and try the contact form (design only — it sends nothing).
+- **Language Learning:** check the courses and fees, and try the contact form (design only — it sends nothing).
+- **Yoga Studio:** check the classes, schedule and fees, and try the contact form (design only — it sends nothing).
+- **Salon:** check the services and price list, and try the booking form (design only — it sends nothing).
+- **Cleaning Service:** check the services and price list, and try the booking form (design only — it sends nothing).
+- **Plumbing Service:** check the services and price list, and try the contact form (design only — it sends nothing).
+- **Electrician Service:** check the services and price list, and try the contact form (design only — it sends nothing).
+- **Moving Service:** check the services and price list, and try the quote form (design only — it sends nothing).
+- **Laundry Service:** check the services and price list, and try the order form (design only — it sends nothing).
+- **Catering Service:** check the menu and packages, and try the quote form (design only — it sends nothing).
+- **Photography Service:** check the packages and price list — colour panels only, no real photos — and try the booking form (design only).
+- **Videography Service:** check the packages and price list, and try the booking form (design only — it sends nothing).
+- **Event Management:** check the services and past events, and try the quote form (design only — it sends nothing).
