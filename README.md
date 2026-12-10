@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-88 live demos (updated 2026-12-10).
+103 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -99,6 +99,21 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Photography Service Landing Page | LensKotha Photography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
 | Videography Service Landing Page | ChobiGhor Videography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
 | Event Management Landing Page | Utsab Event Management — services, past events and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
+| Interior Design Landing Page | Sobuj Interior Design — portfolio grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/ |
+| Architecture Landing Page | Dhaka Architects — project grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/ |
+| Law Firm Landing Page | Ain Kotha Law Firm — practice areas, lawyer cards and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/ |
+| Accounting Firm Landing Page | Hishab Accounting Firm — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/ |
+| Consultancy Landing Page | Smart Consultancy — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/ |
+| Digital Marketing Landing Page | Digital Dhaka Marketing — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/ |
+| SEO Service Landing Page | RankUp SEO Service — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/ |
+| Social Media Service Landing Page | SocialBoost Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/ |
+| Content Writing Landing Page | Lekha Content Writing — services, samples and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/ |
+| Translation Service Landing Page | Bhasha Translation Service — languages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/ |
+| CV Writing Service Landing Page | CV Pro Writing Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/ |
+| Data Entry Service Landing Page | DataCare Entry Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/ |
+| Virtual Assistant Landing Page | Virtual Sathi Assistant — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
+| Online Shop Homepage | Bazar Online Shop — hero banner, categories and featured products | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
+| Single Product Landing Page | AquaPure Water Filter — hero, benefits, price and FAQ | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
 
 ## What to click
 
@@ -191,3 +206,19 @@ Building these demos taught me clean page layout, mobile-first responsive design
 - **Photography Service:** check the packages and price list — colour panels only, no real photos — and try the booking form (design only).
 - **Videography Service:** check the packages and price list, and try the booking form (design only — it sends nothing).
 - **Event Management:** check the services and past events, and try the quote form (design only — it sends nothing).
+
+- **Interior Design:** check the portfolio grid (colour panels only, no real photos) and the services and prices.
+- **Architecture:** check the project grid (colour panels only, no real photos) and the services.
+- **Law Firm:** read the practice areas and the fictional lawyer cards, and try the contact form (design only — it sends nothing).
+- **Accounting Firm:** check the services and price list, and try the contact form (design only — it sends nothing).
+- **Consultancy:** read the services and the 4-step process, and try the contact form (design only — it sends nothing).
+- **Digital Marketing:** read the services and the 4-step process, and try the contact form (design only — it sends nothing).
+- **SEO Service:** read the services and the 4-step process, and try the contact form (design only — it sends nothing).
+- **Social Media Service:** check the packages and price list, and try the contact form (design only — it sends nothing).
+- **Content Writing:** check the services and the writing samples, and try the contact form (design only — it sends nothing).
+- **Translation Service:** check the languages and price list, and try the contact form (design only — it sends nothing).
+- **CV Writing Service:** check the packages and price list, and try the contact form (design only — it sends nothing).
+- **Data Entry Service:** check the services and price list, and try the contact form (design only — it sends nothing).
+- **Virtual Assistant:** check the services and price list, and try the contact form (design only — it sends nothing).
+- **Online Shop:** check the categories and featured products — demo shop, no real order is placed.
+- **Single Product:** read the benefits and price, and tap the FAQ questions to open them — demo page, no real payment.
