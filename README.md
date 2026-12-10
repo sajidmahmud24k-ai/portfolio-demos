@@ -44,6 +44,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Juice Bar Landing Page | FreshSip Juice Bar — menu, combos and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
 | Tea Stall Landing Page | Cha Adda Tea Stall — tea menu, snacks and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
 | Mosque & Madrasa Landing Page | Noorani Mosque & Madrasa — prayer times, classes and notices | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
+| School Landing Page | Bright Star School — classes, admission notice and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/school/ |
+| NGO Landing Page | Alor Path NGO — mission, projects and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/ |
+| Blog Homepage | Dhaka Stories Blog — post cards, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
+| News Homepage | Dhaka Daily News — headline grid, categories and article cards | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
+| Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
 
 ## What to click
 
@@ -75,6 +80,11 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Travel Agency:** check the destination cards and packages, and try the contact form (design only — it sends nothing).
 - **Hotel / Guest House:** check the room cards and price list, and try the booking form (design only — it sends nothing).
 - **Real Estate:** check the property cards and price list, and try the contact form (design only — it sends nothing).
+- **School:** check the classes and fees, read the admission notice, and try the admission form (design only — it sends nothing).
+- **NGO:** read the mission and projects, and try the donate button (design only — no payment is taken).
+- **Blog Homepage:** type in the search box to filter the posts, and check the post cards and categories.
+- **News Homepage:** check the headline grid and categories — headlines are fictional, not real news.
+- **Recipe Page:** check the ingredients table, cooking steps and cooking time.
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
 
 ## Tools used
