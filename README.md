@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-118 live demos (updated 2026-12-10).
+138 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -129,6 +129,26 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Search Filter | Demo Search Filter — product list filtered by typing | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
 | Sort | Demo Sort — product list sorted by price | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
 | Load More | Demo Load More — 6 items shown, load more reveals 6 more | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
+| Back to Top Button | Demo Back to Top — button appears on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/ |
+| Scroll Progress Bar | Demo Scroll Progress — top bar showing reading progress | https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/ |
+| Sticky Sidebar | Demo Sticky Sidebar — sidebar that follows scroll on desktop | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/ |
+| Responsive Table | Demo Responsive Table — table that scrolls on mobile | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/ |
+| Responsive Grid | Demo Responsive Grid — cards reflow from 3 columns to 1 column | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/ |
+| Print-Friendly Page | Demo Print Friendly — a page with a print stylesheet | https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/ |
+| Email Template | Demo Email Template — simple HTML email layout, tables and inline CSS | https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/ |
+| Newsletter Signup | Demo Newsletter Signup — form design only with a thank-you note | https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/ |
+| Popup Modal | Demo Popup Modal — a modal that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/ |
+| Toast Notification | Demo Toast Notification — a small message that appears and fades | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ |
+| Tooltip | Demo Tooltip — hover tooltips on buttons with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ |
+| Hover Card | Demo Hover Card — cards that lift and shadow on hover | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ |
+| Animated Button | Demo Animated Button — buttons with hover animations, CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ |
+| Gradient Hero | Demo Gradient Hero — a hero section with a CSS gradient background | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ |
+| Glassmorphism Card | Demo Glassmorphism Card — frosted-glass cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ |
+| Neumorphism Card | Demo Neumorphism Card — soft-shadow cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/ |
+| Minimal Portfolio | Tanvir Hasan — one-column layout, big type and whitespace | https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/ |
+| Bold Portfolio | Rahim Uddin — big colours, big type, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ |
+| Dark Portfolio | Nusrat Jahan — dark background, light text, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ |
+| Light Portfolio | Arif Hossain — white background, pastel accents, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ |
 
 ## What to click
 
@@ -178,6 +198,27 @@ Practice concepts, not client work. These are small front-end pages I built to l
 - **Product Detail Page:** read the price and description, and try the add-to-cart button (design only).
 - **Blog Post Page:** read the post and the related posts.
 - **Coming Soon:** watch the live countdown and try the notify-me form (design only — the form does not send emails).
+
+- **Back to Top:** scroll down — the button appears in the corner; tap it to go back to the top.
+- **Scroll Progress:** scroll the page — the bar at the very top fills up.
+- **Sticky Sidebar:** scroll down — the sidebar stays in view on desktop.
+- **Responsive Table:** on a phone width the table scrolls sideways inside its box.
+- **Responsive Grid:** resize the window — 3 columns become 2, then 1.
+- **Print-Friendly:** tap Print — the menu and buttons are hidden on paper.
+- **Email Template:** read the sample email built with tables and inline CSS.
+- **Newsletter Signup:** type an email and subscribe — a thank-you note appears (demo only).
+- **Popup Modal:** tap Open the popup — close it with the button, outside tap or Escape.
+- **Toast Notification:** tap the button — a small message appears and fades after 3 seconds.
+- **Tooltip:** hover a button to see its tip (CSS only).
+- **Hover Card:** hover a card — it lifts and the shadow grows.
+- **Animated Button:** hover the buttons — pulse, grow, slide and shake.
+- **Gradient Hero:** look at the gradient hero and gradient boxes.
+- **Glassmorphism Card:** look at the frosted-glass cards over the gradient.
+- **Neumorphism Card:** look at the soft-shadow cards on light grey.
+- **Minimal Portfolio:** a one-column portfolio with big type and whitespace.
+- **Bold Portfolio:** a bold portfolio with big colours and big type.
+- **Dark Portfolio:** a dark portfolio with light text.
+- **Light Portfolio:** a light portfolio with pastel accents.
 
 ## Tools used
 

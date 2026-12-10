@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Scroll Progress — Top Bar Shows Reading Progress</title>
+<meta name="description" content="Demo scroll progress bar — top bar showing reading progress with basic JavaScript. A practice-concept page.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230369a1'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; background: #f9fafb; line-height: 1.6; }
+  img, table { max-width: 100%; }
+  header { background: #0369a1; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  nav a { color: #fff; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fff; color: #fff; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #0369a1, #0ea5e9); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  .btn { display: inline-block; background: #fff; color: #0369a1; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 4px; }
+  .btn:hover { background: #e5e7eb; }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #0369a1; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .card h4 { color: #0369a1; margin-bottom: 6px; }
+  .card .cat { font-size: 0.85rem; color: #6b7280; }
+  .price { font-weight: bold; color: #0369a1; margin-top: 8px; }
+  table { width: 100%; max-width: 720px; margin: 0 auto; border-collapse: collapse; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  td, th { padding: 12px 16px; border-bottom: 1px solid #eee; text-align: left; }
+  tr:last-child td { border-bottom: none; }
+  th { background: #0369a1; color: #fff; }
+  form { max-width: 480px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  form label { display: block; margin-bottom: 4px; font-weight: bold; }
+  form input, form select, form textarea { width: 100%; padding: 10px; margin-bottom: 14px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; }
+  form button { width: 100%; padding: 12px; background: #0369a1; color: #fff; border: none; border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  .note { font-size: 0.85rem; color: #6b7280; }
+  footer { background: #0369a1; color: #fff; text-align: center; padding: 24px 20px; }
+  footer a { color: #fff; }
+  footer .note { color: #e5e7eb; }
+  @media (max-width: 640px) {
+    .menu-toggle { display: block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    .hero h2 { font-size: 1.6rem; }
+  }
+  #progress { position: fixed; top: 0; left: 0; height: 6px; background: #f59e0b; width: 0%; z-index: 60; }
+  #progress-text { text-align: center; font-weight: bold; color: #0369a1; margin-bottom: 20px; }
+
+
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header>
+  <h1>Demo Scroll Progress</h1>
+  <button class="menu-toggle">Menu</button>
+  <nav>
+<a href="#home">Home</a><a href="#demo">Demo</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Scroll progress bar</h2>
+  <p>Scroll this long page — the bar at the very top fills up as you read.</p>
+</section>
+
+<section id="demo">
+  <h3>A long demo page</h3>
+  <p class="sub">Watch the bar at the top of the page.</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 1 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 2 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 3 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 4 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 5 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 6 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 7 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 8 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 9 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 10 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 11 of the demo page — sample text for scrolling.)</p>
+  <p style="margin-bottom:14px;">This is sample text on the demo page. It shows how the page looks with real content and how the layout behaves when the page is long. (Paragraph 12 of the demo page — sample text for scrolling.)</p>
+
+</section>
+
+<section class="contact" id="contact">
+  <h3>Contact</h3>
+  <p>Demo Scroll Progress — a fictional page for this demo.</p>
+  <p>Email: hello@example.com (demo address — not a real address).</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+</section>
+<footer>
+  <p>Demo Scroll Progress</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+<script>
+  document.querySelector('.menu-toggle').addEventListener('click', function() {
+    document.querySelector('nav').classList.toggle('open');
+  });
+  var bar = document.getElementById('progress');
+  var label = document.getElementById('progress-text');
+  window.addEventListener('scroll', function() {
+    var total = document.documentElement.scrollHeight - window.innerHeight;
+    var pct = total > 0 ? Math.round((window.scrollY / total) * 100) : 0;
+    bar.style.width = pct + '%';
+    label.textContent = 'Reading progress: ' + pct + '%';
+  });
+
+</script>
+</body>
+</html>
