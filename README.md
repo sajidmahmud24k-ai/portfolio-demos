@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-61 live demos (updated 2026-12-10).
+73 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -72,6 +72,18 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Search Results Page | Demo Search (fictional) — search box, result cards and filters design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
 | Product Detail Page | Demo Shop (fictional) — image, price, description and add-to-cart button design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
 | Blog Post Page | Dhaka Stories (fictional) — title, author, date, paragraphs and related posts | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
+| Event Ticket Page | Dhaka Music Night 2027 (fictional) — ticket tiers, price list and buy buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/ |
+| Course Landing Page | Web Basics Course (fictional) — lessons list, instructor card and enrol button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/course/ |
+| Webinar Landing Page | Learn Responsive Design (fictional) — date, speaker, countdown and register form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/ |
+| App Landing Page | FreshBazar App (fictional) — phone mockup, features list and download buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/ |
+| SaaS Landing Page | TaskFlow (fictional) — hero, features, pricing and FAQ (front-end only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/ |
+| Charity Landing Page | Alor Asha Foundation (fictional) — mission, impact numbers and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/ |
+| Pet Shop Landing Page | Happy Paws Pet Shop (fictional) — product grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/ |
+| Plant Nursery Landing Page | Green Leaf Nursery (fictional) — plant grid, care tips and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/ |
+| Stationery Shop Landing Page | Boi Khata Stationery (fictional) — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/ |
+| Gift Shop Landing Page | Upahar Gift Shop (fictional) — product grid, categories and WhatsApp button (demo button) | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
+| Sports Club Landing Page | Dhaka Stars Sports Club (fictional) — teams, schedule and membership form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
+| Music Band Landing Page | Sur Band (fictional) — band photo placeholder, songs list, events and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
 
 ## What to click
 
@@ -136,3 +148,16 @@ Building these demos taught me clean page layout, mobile-first responsive design
 - Contra: https://contra.com/sajid_mahmoud_tm3mitts/work
 - LinkedIn: https://www.linkedin.com/in/sajid-mahmud-148ba0454
 - GitHub: https://github.com/sajidmahmud24k-ai
+
+- **Event Ticket:** check the ticket tiers and price list — buy buttons are design only, no payment is taken.
+- **Course:** read the lessons list and instructor card — the enrol button is design only.
+- **Webinar:** watch the live countdown to 15 January 2027 and try the register form (design only — it sends nothing).
+- **App Landing:** check the phone mockup and features — download buttons are design only.
+- **SaaS:** check the features and pricing, and tap the FAQ questions to open them.
+- **Charity:** read the mission and the sample impact numbers — the donate button is design only, no payment is taken.
+- **Pet Shop:** check the product grid and prices, and read the services.
+- **Plant Nursery:** check the plant grid and prices, and read the care tips.
+- **Stationery:** check the product grid and categories.
+- **Gift Shop:** check the product grid and try the WhatsApp button (demo button — no real order is placed).
+- **Sports Club:** check the teams and schedule, and try the membership form (design only — it sends nothing).
+- **Music Band:** read the songs list and events — the band photo is a colour panel placeholder, no real photo.
