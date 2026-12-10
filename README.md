@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-41 live demos (updated 2026-12-10).
+49 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -51,6 +51,15 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Blog Homepage | Dhaka Stories Blog — post cards, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
 | News Homepage | Dhaka Daily News — headline grid, categories and article cards | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
 | Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
+
+| Resume / CV Page | Rahim Uddin (fictional) — education, skills, experience and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ |
+| Business Card Page | Rahim Uddin (fictional) — name, role, contact buttons and social links | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ |
+| Link-in-Bio Page | Nusrat Jahan (fictional) — profile, bio and 5 link buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ |
+| Pricing Page | CloudBox (fictional) — 3 pricing cards, feature lists and CTA buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ |
+| FAQ Page | ShopCare (fictional) — accordion questions and answers with JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/ |
+| Contact Page | Green Leaf Office (fictional) — form design, map placeholder and contact details | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
+| About Page | Bright Team (fictional) — story, team cards and values list | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
+| Services Page | SmartCare Services (fictional) — 6 service cards with icons and short text | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
 
 ## What to click
 
