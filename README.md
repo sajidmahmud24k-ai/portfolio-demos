@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-103 live demos (updated 2026-12-10).
+118 live demos (updated 2026-12-10).
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -114,6 +114,21 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Virtual Assistant Landing Page | Virtual Sathi Assistant — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
 | Online Shop Homepage | Bazar Online Shop — hero banner, categories and featured products | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
 | Single Product Landing Page | AquaPure Water Filter — hero, benefits, price and FAQ | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
+| Waitlist Page | FreshSip Waitlist — email input, thank-you note, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/ |
+| Maintenance Page | Green Leaf Shop — "we are fixing the site" message and return time | https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/ |
+| Age Verification Page | Demo Age Check — yes/no buttons design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/ |
+| Cookie Notice Bar | Demo Cookie Bar — accept/decline buttons with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/ |
+| Dark / Light Mode Toggle | Demo Theme Switch — one page with a working theme switch | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/ |
+| Sticky Header | Demo Sticky Header — header that stays on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/ |
+| Mobile Menu | Demo Mobile Menu — hamburger menu that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/ |
+| Image Slider | Demo Image Slider — 3 colour-panel slides with next/previous buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/ |
+| Tabs | Demo Tabs — 3 tabs switching content with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/ |
+| Accordion FAQ | Demo Accordion FAQ — questions that expand and collapse | https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/ |
+| Countdown Timer | Demo Countdown Timer — reusable countdown to any date | https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/ |
+| Form Validation | Demo Form Validation — name/email/message checks | https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/ |
+| Search Filter | Demo Search Filter — product list filtered by typing | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
+| Sort | Demo Sort — product list sorted by price | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
+| Load More | Demo Load More — 6 items shown, load more reveals 6 more | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
 
 ## What to click
 
@@ -222,3 +237,18 @@ Building these demos taught me clean page layout, mobile-first responsive design
 - **Virtual Assistant:** check the services and price list, and try the contact form (design only — it sends nothing).
 - **Online Shop:** check the categories and featured products — demo shop, no real order is placed.
 - **Single Product:** read the benefits and price, and tap the FAQ questions to open them — demo page, no real payment.
+- **Waitlist:** type an email and tap Join — a thank-you note appears (demo only, no real signup).
+- **Maintenance:** read the "we are fixing the site" message and the return time.
+- **Age Verification:** tap Yes or No and read the message (design only).
+- **Cookie Notice Bar:** tap Accept or Decline — the bar hides and your choice is shown.
+- **Dark / Light Mode Toggle:** tap the button to switch the page between light and dark mode.
+- **Sticky Header:** scroll down — the header stays at the top and gets a shadow.
+- **Mobile Menu:** tap the Menu button — the menu opens and closes (try it on a phone width).
+- **Image Slider:** tap Next / Previous or a dot — 3 colour-panel slides (no real photos).
+- **Tabs:** tap About, Services or Contact — the content below switches.
+- **Accordion FAQ:** tap a question to open its answer, tap again to close it.
+- **Countdown Timer:** watch the live countdown — pick any date and it counts down to that date.
+- **Form Validation:** try sending the form empty, then with good values — it shows a message for each problem.
+- **Search Filter:** type in the search box — the product list filters as you type.
+- **Sort:** tap Low to High, High to Low or Name A to Z — the product list re-orders.
+- **Load More:** 6 items are shown first — tap Load More to reveal 6 more.
