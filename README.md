@@ -2,153 +2,153 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-138 live demos (updated 2026-12-10).
+138 live demos (updated 2026-12-11). Screenshots for every demo are in the screenshots/ folder.
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
 ## Live demos
 
-| Demo | What it is | Live link |
-|---|---|---|
-| Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ |
-| Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ |
-| Personal Portfolio Page | My own portfolio page — about, skills, projects, services | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ |
-| Before / After Fix Demo | One café page, broken on mobile — and the same page fixed | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ |
-| Restaurant Landing Page | Sunrise Café — menu, hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ |
-| Coming Soon Page | Green Leaf Fest — countdown and notify-me form | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ |
-| Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ |
-| Barber Shop Landing Page | Sharp Cut Barber Shop — services, prices and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ |
-| Gym & Fitness Landing Page | PowerFit Gym — classes, trainers, timetable and membership plans | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ |
-| Coffee Shop Landing Page | Cozy Bean Coffee House — menu, gallery, location and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ |
-| Tailor Shop Landing Page | Stitch & Style Tailor — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ |
-| Mobile Repair Shop Landing Page | FixFone Mobile Care — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/ |
-| Tutoring Landing Page | Bright Future Coaching — subjects, fees, class times and admission form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/ |
-| Photography Portfolio | Lens & Light Studio — gallery grid, lightbox, about and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ |
-| Freelancer Portfolio Demo v2 | Rahim Uddin — skill bars, project cards and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ |
-| Student Portfolio Demo | Tanvir Hasan — education, skills, projects and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ |
-| Event Invitation Page | Dhaka Spring Fest 2027 — date, venue, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ |
-| Wedding Invitation Page | Arif &amp; Nusrat — couple, details, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ |
-| Eid Greeting Landing Page | Eid al-Fitr 2027 — greeting, countdown and event details | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ |
-| New Year Coming Soon Page | Happy New Year 2027 — countdown to 1 January 2027 and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ |
-| Product Launch Coming Soon Page | FreshSip water bottle — countdown, features list and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ |
-| Clinic / Doctor Landing Page | CarePlus Clinic — services, doctors, visiting hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ |
-| Pharmacy Landing Page | Shifa Pharmacy — services, medicine categories and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ |
-| Grocery Shop Landing Page | Fresh Bazaar Grocery — product grid, categories and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ |
-| Book Shop Landing Page | Boi Ghor Book Shop — book grid, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ |
-| Flower Shop Landing Page | Phool Bari Flower Shop — product grid, price list and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ |
-| Electronics Shop Landing Page | TechZone Electronics — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ |
-| Fashion Boutique Landing Page | Rangdhonu Fashion House — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ |
-| Travel Agency Landing Page | Dhaka Travels — destination cards, packages and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ |
-| Hotel / Guest House Landing Page | Green View Guest House — room cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ |
-| Real Estate Landing Page | Dhaka Homes — property cards, price list and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ |
-| Car Rental Landing Page | Dhaka Ride Car Rental — car cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/ |
-| Food Delivery Landing Page | QuickBite Food Delivery — restaurant list, menu grid and order button | https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/ |
-| Juice Bar Landing Page | FreshSip Juice Bar — menu, combos and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ |
-| Tea Stall Landing Page | Cha Adda Tea Stall — tea menu, snacks and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ |
-| Mosque & Madrasa Landing Page | Noorani Mosque & Madrasa — prayer times, classes and notices | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ |
-| School Landing Page | Bright Star School — classes, admission notice and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/school/ |
-| NGO Landing Page | Alor Path NGO — mission, projects and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/ |
-| Blog Homepage | Dhaka Stories Blog — post cards, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ |
-| News Homepage | Dhaka Daily News — headline grid, categories and article cards | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ |
-| Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ |
+| Demo | What it is | Live link | Screenshot |
+|---|---|---|---|
+| Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ | <img src="screenshots/food-shop-desktop.png" width="240" alt="Food Shop Website screenshot"> |
+| Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ | <img src="screenshots/fresh-food-desktop.png" width="240" alt="Fresh Food Shop Website screenshot"> |
+| Personal Portfolio Page | My own portfolio page — about, skills, projects, services | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ | <img src="screenshots/portfolio-desktop.png" width="240" alt="Personal Portfolio Page screenshot"> |
+| Before / After Fix Demo | One café page, broken on mobile — and the same page fixed | https://sajidmahmud24k-ai.github.io/portfolio-demos/before-after-fix/ | <img src="screenshots/before-after-fixed-desktop.png" width="240" alt="Before / After Fix Demo screenshot"> |
+| Restaurant Landing Page | Sunrise Café — menu, hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/restaurant/ | <img src="screenshots/restaurant-desktop.png" width="240" alt="Restaurant Landing Page screenshot"> |
+| Coming Soon Page | Green Leaf Fest — countdown and notify-me form | https://sajidmahmud24k-ai.github.io/portfolio-demos/coming-soon/ | <img src="screenshots/coming-soon-desktop.png" width="240" alt="Coming Soon Page screenshot"> |
+| Bakery Landing Page | Sweet Crumb Bakery — menu, hours and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/bakery/ | <img src="screenshots/bakery-desktop.png" width="240" alt="Bakery Landing Page screenshot"> |
+| Barber Shop Landing Page | Sharp Cut Barber Shop — services, prices and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/barber/ | <img src="screenshots/barber-desktop.png" width="240" alt="Barber Shop Landing Page screenshot"> |
+| Gym & Fitness Landing Page | PowerFit Gym — classes, trainers, timetable and membership plans | https://sajidmahmud24k-ai.github.io/portfolio-demos/gym/ | <img src="screenshots/gym-desktop.png" width="240" alt="Gym & Fitness Landing Page screenshot"> |
+| Coffee Shop Landing Page | Cozy Bean Coffee House — menu, gallery, location and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/coffee/ | <img src="screenshots/coffee-desktop.png" width="240" alt="Coffee Shop Landing Page screenshot"> |
+| Tailor Shop Landing Page | Stitch & Style Tailor — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tailor/ | <img src="screenshots/tailor-desktop.png" width="240" alt="Tailor Shop Landing Page screenshot"> |
+| Mobile Repair Shop Landing Page | FixFone Mobile Care — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-repair/ | <img src="screenshots/mobile-repair-desktop.png" width="240" alt="Mobile Repair Shop Landing Page screenshot"> |
+| Tutoring Landing Page | Bright Future Coaching — subjects, fees, class times and admission form | https://sajidmahmud24k-ai.github.io/portfolio-demos/tutoring/ | <img src="screenshots/tutoring-desktop.png" width="240" alt="Tutoring Landing Page screenshot"> |
+| Photography Portfolio | Lens & Light Studio — gallery grid, lightbox, about and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography/ | <img src="screenshots/photography-desktop.png" width="240" alt="Photography Portfolio screenshot"> |
+| Freelancer Portfolio Demo v2 | Rahim Uddin — skill bars, project cards and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/freelancer-v2/ | <img src="screenshots/freelancer-v2-desktop.png" width="240" alt="Freelancer Portfolio Demo v2 screenshot"> |
+| Student Portfolio Demo | Tanvir Hasan — education, skills, projects and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/student/ | <img src="screenshots/student-desktop.png" width="240" alt="Student Portfolio Demo screenshot"> |
+| Event Invitation Page | Dhaka Spring Fest 2027 — date, venue, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-invitation/ | <img src="screenshots/event-invitation-desktop.png" width="240" alt="Event Invitation Page screenshot"> |
+| Wedding Invitation Page | Arif &amp; Nusrat — couple, details, countdown and RSVP form | https://sajidmahmud24k-ai.github.io/portfolio-demos/wedding-invitation/ | <img src="screenshots/wedding-invitation-desktop.png" width="240" alt="Wedding Invitation Page screenshot"> |
+| Eid Greeting Landing Page | Eid al-Fitr 2027 — greeting, countdown and event details | https://sajidmahmud24k-ai.github.io/portfolio-demos/eid-greeting/ | <img src="screenshots/eid-greeting-desktop.png" width="240" alt="Eid Greeting Landing Page screenshot"> |
+| New Year Coming Soon Page | Happy New Year 2027 — countdown to 1 January 2027 and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/new-year-2027/ | <img src="screenshots/new-year-2027-desktop.png" width="240" alt="New Year Coming Soon Page screenshot"> |
+| Product Launch Coming Soon Page | FreshSip water bottle — countdown, features list and notify form | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-launch/ | <img src="screenshots/product-launch-desktop.png" width="240" alt="Product Launch Coming Soon Page screenshot"> |
+| Clinic / Doctor Landing Page | CarePlus Clinic — services, doctors, visiting hours and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/clinic/ | <img src="screenshots/clinic-desktop.png" width="240" alt="Clinic / Doctor Landing Page screenshot"> |
+| Pharmacy Landing Page | Shifa Pharmacy — services, medicine categories and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/pharmacy/ | <img src="screenshots/pharmacy-desktop.png" width="240" alt="Pharmacy Landing Page screenshot"> |
+| Grocery Shop Landing Page | Fresh Bazaar Grocery — product grid, categories and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/grocery/ | <img src="screenshots/grocery-desktop.png" width="240" alt="Grocery Shop Landing Page screenshot"> |
+| Book Shop Landing Page | Boi Ghor Book Shop — book grid, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/book-shop/ | <img src="screenshots/book-shop-desktop.png" width="240" alt="Book Shop Landing Page screenshot"> |
+| Flower Shop Landing Page | Phool Bari Flower Shop — product grid, price list and WhatsApp order | https://sajidmahmud24k-ai.github.io/portfolio-demos/flower-shop/ | <img src="screenshots/flower-shop-desktop.png" width="240" alt="Flower Shop Landing Page screenshot"> |
+| Electronics Shop Landing Page | TechZone Electronics — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electronics/ | <img src="screenshots/electronics-desktop.png" width="240" alt="Electronics Shop Landing Page screenshot"> |
+| Fashion Boutique Landing Page | Rangdhonu Fashion House — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/fashion-boutique/ | <img src="screenshots/fashion-boutique-desktop.png" width="240" alt="Fashion Boutique Landing Page screenshot"> |
+| Travel Agency Landing Page | Dhaka Travels — destination cards, packages and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/travel-agency/ | <img src="screenshots/travel-agency-desktop.png" width="240" alt="Travel Agency Landing Page screenshot"> |
+| Hotel / Guest House Landing Page | Green View Guest House — room cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/hotel/ | <img src="screenshots/hotel-desktop.png" width="240" alt="Hotel / Guest House Landing Page screenshot"> |
+| Real Estate Landing Page | Dhaka Homes — property cards, price list and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/real-estate/ | <img src="screenshots/real-estate-desktop.png" width="240" alt="Real Estate Landing Page screenshot"> |
+| Car Rental Landing Page | Dhaka Ride Car Rental — car cards, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/car-rental/ | <img src="screenshots/car-rental-desktop.png" width="240" alt="Car Rental Landing Page screenshot"> |
+| Food Delivery Landing Page | QuickBite Food Delivery — restaurant list, menu grid and order button | https://sajidmahmud24k-ai.github.io/portfolio-demos/food-delivery/ | <img src="screenshots/food-delivery-desktop.png" width="240" alt="Food Delivery Landing Page screenshot"> |
+| Juice Bar Landing Page | FreshSip Juice Bar — menu, combos and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/juice-bar/ | <img src="screenshots/juice-bar-desktop.png" width="240" alt="Juice Bar Landing Page screenshot"> |
+| Tea Stall Landing Page | Cha Adda Tea Stall — tea menu, snacks and opening hours | https://sajidmahmud24k-ai.github.io/portfolio-demos/tea-stall/ | <img src="screenshots/tea-stall-desktop.png" width="240" alt="Tea Stall Landing Page screenshot"> |
+| Mosque & Madrasa Landing Page | Noorani Mosque & Madrasa — prayer times, classes and notices | https://sajidmahmud24k-ai.github.io/portfolio-demos/mosque-madrasa/ | <img src="screenshots/mosque-madrasa-desktop.png" width="240" alt="Mosque & Madrasa Landing Page screenshot"> |
+| School Landing Page | Bright Star School — classes, admission notice and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/school/ | <img src="screenshots/school-desktop.png" width="240" alt="School Landing Page screenshot"> |
+| NGO Landing Page | Alor Path NGO — mission, projects and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/ngo/ | <img src="screenshots/ngo-desktop.png" width="240" alt="NGO Landing Page screenshot"> |
+| Blog Homepage | Dhaka Stories Blog — post cards, categories and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog/ | <img src="screenshots/blog-desktop.png" width="240" alt="Blog Homepage screenshot"> |
+| News Homepage | Dhaka Daily News — headline grid, categories and article cards | https://sajidmahmud24k-ai.github.io/portfolio-demos/news/ | <img src="screenshots/news-desktop.png" width="240" alt="News Homepage screenshot"> |
+| Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ | <img src="screenshots/recipe-desktop.png" width="240" alt="Recipe Page screenshot"> |
 
-| Resume / CV Page | Rahim Uddin (fictional) — education, skills, experience and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ |
-| Business Card Page | Rahim Uddin (fictional) — name, role, contact buttons and social links | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ |
-| Link-in-Bio Page | Nusrat Jahan (fictional) — profile, bio and 5 link buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ |
-| Pricing Page | CloudBox (fictional) — 3 pricing cards, feature lists and CTA buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ |
-| FAQ Page | ShopCare (fictional) — accordion questions and answers with JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/ |
-| Contact Page | Green Leaf Office (fictional) — form design, map placeholder and contact details | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ |
-| About Page | Bright Team (fictional) — story, team cards and values list | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ |
-| Services Page | SmartCare Services (fictional) — 6 service cards with icons and short text | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ |
-| Gallery Page | Rang Gallery (fictional) — image grid with lightbox and JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/ |
-| Testimonial Page | Happy Words (fictional) — 3 testimonial cards with fictional names | https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/ |
-| 404 Error Page | Lost Page (fictional) — friendly message, home button and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/ |
-| Thank-You Page | Thank You (fictional) — confirmation message, next steps and home button | https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/ |
-| Login Page Design | Demo Login (fictional) — form design only, visual only, no real login | https://sajidmahmud24k-ai.github.io/portfolio-demos/login/ |
-| Signup Page Design | Demo Signup (fictional) — form design only, visual only, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/ |
-| Checkout Page Design | Demo Checkout (fictional) — order summary, form design only, no real payment | https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/ |
-| Cart Page | Demo Cart (fictional) — cart items, quantity buttons, total, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/ |
-| Wishlist Page | Demo Wishlist (fictional) — saved items grid, remove button, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/ |
-| Search Results Page | Demo Search (fictional) — search box, result cards and filters design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ |
-| Product Detail Page | Demo Shop (fictional) — image, price, description and add-to-cart button design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ |
-| Blog Post Page | Dhaka Stories (fictional) — title, author, date, paragraphs and related posts | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ |
-| Event Ticket Page | Dhaka Music Night 2027 (fictional) — ticket tiers, price list and buy buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/ |
-| Course Landing Page | Web Basics Course (fictional) — lessons list, instructor card and enrol button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/course/ |
-| Webinar Landing Page | Learn Responsive Design (fictional) — date, speaker, countdown and register form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/ |
-| App Landing Page | FreshBazar App (fictional) — phone mockup, features list and download buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/ |
-| SaaS Landing Page | TaskFlow (fictional) — hero, features, pricing and FAQ (front-end only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/ |
-| Charity Landing Page | Alor Asha Foundation (fictional) — mission, impact numbers and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/ |
-| Pet Shop Landing Page | Happy Paws Pet Shop (fictional) — product grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/ |
-| Plant Nursery Landing Page | Green Leaf Nursery (fictional) — plant grid, care tips and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/ |
-| Stationery Shop Landing Page | Boi Khata Stationery (fictional) — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/ |
-| Gift Shop Landing Page | Upahar Gift Shop (fictional) — product grid, categories and WhatsApp button (demo button) | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ |
-| Sports Club Landing Page | Dhaka Stars Sports Club (fictional) — teams, schedule and membership form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ |
-| Music Band Landing Page | Sur Band (fictional) — band photo placeholder, songs list, events and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ |
-| Dance Academy Landing Page | Nritya Academy — classes, fees, schedule and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ |
-| Driving School Landing Page | Safe Drive Driving School — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ |
-| Computer Training Centre Landing Page | TechSkill Computer Training Centre — courses, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ |
-| Language Learning Landing Page | Bhasha Shikhi Language Academy — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/ |
-| Yoga Studio Landing Page | Shanti Yoga Studio — classes, schedule, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/ |
-| Salon / Beauty Parlour Landing Page | Rupkotha Salon & Beauty Parlour — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/ |
-| Cleaning Service Landing Page | CleanHome Cleaning Service — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/ |
-| Plumbing Service Landing Page | FastFix Plumbing Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/ |
-| Electrician Service Landing Page | BrightLight Electrician Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/ |
-| Moving Service Landing Page | EasyMove Moving Service — services, price list and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/ |
-| Laundry Service Landing Page | FreshWash Laundry Service — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/ |
-| Catering Service Landing Page | Shahi Catering Service — menu, packages and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/ |
-| Photography Service Landing Page | LensKotha Photography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ |
-| Videography Service Landing Page | ChobiGhor Videography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ |
-| Event Management Landing Page | Utsab Event Management — services, past events and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ |
-| Interior Design Landing Page | Sobuj Interior Design — portfolio grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/ |
-| Architecture Landing Page | Dhaka Architects — project grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/ |
-| Law Firm Landing Page | Ain Kotha Law Firm — practice areas, lawyer cards and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/ |
-| Accounting Firm Landing Page | Hishab Accounting Firm — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/ |
-| Consultancy Landing Page | Smart Consultancy — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/ |
-| Digital Marketing Landing Page | Digital Dhaka Marketing — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/ |
-| SEO Service Landing Page | RankUp SEO Service — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/ |
-| Social Media Service Landing Page | SocialBoost Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/ |
-| Content Writing Landing Page | Lekha Content Writing — services, samples and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/ |
-| Translation Service Landing Page | Bhasha Translation Service — languages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/ |
-| CV Writing Service Landing Page | CV Pro Writing Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/ |
-| Data Entry Service Landing Page | DataCare Entry Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/ |
-| Virtual Assistant Landing Page | Virtual Sathi Assistant — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ |
-| Online Shop Homepage | Bazar Online Shop — hero banner, categories and featured products | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ |
-| Single Product Landing Page | AquaPure Water Filter — hero, benefits, price and FAQ | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ |
-| Waitlist Page | FreshSip Waitlist — email input, thank-you note, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/ |
-| Maintenance Page | Green Leaf Shop — "we are fixing the site" message and return time | https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/ |
-| Age Verification Page | Demo Age Check — yes/no buttons design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/ |
-| Cookie Notice Bar | Demo Cookie Bar — accept/decline buttons with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/ |
-| Dark / Light Mode Toggle | Demo Theme Switch — one page with a working theme switch | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/ |
-| Sticky Header | Demo Sticky Header — header that stays on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/ |
-| Mobile Menu | Demo Mobile Menu — hamburger menu that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/ |
-| Image Slider | Demo Image Slider — 3 colour-panel slides with next/previous buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/ |
-| Tabs | Demo Tabs — 3 tabs switching content with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/ |
-| Accordion FAQ | Demo Accordion FAQ — questions that expand and collapse | https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/ |
-| Countdown Timer | Demo Countdown Timer — reusable countdown to any date | https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/ |
-| Form Validation | Demo Form Validation — name/email/message checks | https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/ |
-| Search Filter | Demo Search Filter — product list filtered by typing | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ |
-| Sort | Demo Sort — product list sorted by price | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ |
-| Load More | Demo Load More — 6 items shown, load more reveals 6 more | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ |
-| Back to Top Button | Demo Back to Top — button appears on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/ |
-| Scroll Progress Bar | Demo Scroll Progress — top bar showing reading progress | https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/ |
-| Sticky Sidebar | Demo Sticky Sidebar — sidebar that follows scroll on desktop | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/ |
-| Responsive Table | Demo Responsive Table — table that scrolls on mobile | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/ |
-| Responsive Grid | Demo Responsive Grid — cards reflow from 3 columns to 1 column | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/ |
-| Print-Friendly Page | Demo Print Friendly — a page with a print stylesheet | https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/ |
-| Email Template | Demo Email Template — simple HTML email layout, tables and inline CSS | https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/ |
-| Newsletter Signup | Demo Newsletter Signup — form design only with a thank-you note | https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/ |
-| Popup Modal | Demo Popup Modal — a modal that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/ |
-| Toast Notification | Demo Toast Notification — a small message that appears and fades | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ |
-| Tooltip | Demo Tooltip — hover tooltips on buttons with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ |
-| Hover Card | Demo Hover Card — cards that lift and shadow on hover | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ |
-| Animated Button | Demo Animated Button — buttons with hover animations, CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ |
-| Gradient Hero | Demo Gradient Hero — a hero section with a CSS gradient background | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ |
-| Glassmorphism Card | Demo Glassmorphism Card — frosted-glass cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ |
-| Neumorphism Card | Demo Neumorphism Card — soft-shadow cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/ |
-| Minimal Portfolio | Tanvir Hasan — one-column layout, big type and whitespace | https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/ |
-| Bold Portfolio | Rahim Uddin — big colours, big type, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ |
-| Dark Portfolio | Nusrat Jahan — dark background, light text, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ |
-| Light Portfolio | Arif Hossain — white background, pastel accents, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ |
+| Resume / CV Page | Rahim Uddin (fictional) — education, skills, experience and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ | <img src="screenshots/resume-desktop.png" width="240" alt="Resume / CV Page screenshot"> |
+| Business Card Page | Rahim Uddin (fictional) — name, role, contact buttons and social links | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ | <img src="screenshots/business-card-desktop.png" width="240" alt="Business Card Page screenshot"> |
+| Link-in-Bio Page | Nusrat Jahan (fictional) — profile, bio and 5 link buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ | <img src="screenshots/link-in-bio-desktop.png" width="240" alt="Link-in-Bio Page screenshot"> |
+| Pricing Page | CloudBox (fictional) — 3 pricing cards, feature lists and CTA buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ | <img src="screenshots/pricing-desktop.png" width="240" alt="Pricing Page screenshot"> |
+| FAQ Page | ShopCare (fictional) — accordion questions and answers with JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/faq/ | <img src="screenshots/faq-desktop.png" width="240" alt="FAQ Page screenshot"> |
+| Contact Page | Green Leaf Office (fictional) — form design, map placeholder and contact details | https://sajidmahmud24k-ai.github.io/portfolio-demos/contact/ | <img src="screenshots/contact-desktop.png" width="240" alt="Contact Page screenshot"> |
+| About Page | Bright Team (fictional) — story, team cards and values list | https://sajidmahmud24k-ai.github.io/portfolio-demos/about/ | <img src="screenshots/about-desktop.png" width="240" alt="About Page screenshot"> |
+| Services Page | SmartCare Services (fictional) — 6 service cards with icons and short text | https://sajidmahmud24k-ai.github.io/portfolio-demos/services/ | <img src="screenshots/services-desktop.png" width="240" alt="Services Page screenshot"> |
+| Gallery Page | Rang Gallery (fictional) — image grid with lightbox and JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/gallery/ | <img src="screenshots/gallery-desktop.png" width="240" alt="Gallery Page screenshot"> |
+| Testimonial Page | Happy Words (fictional) — 3 testimonial cards with fictional names | https://sajidmahmud24k-ai.github.io/portfolio-demos/testimonial/ | <img src="screenshots/testimonial-desktop.png" width="240" alt="Testimonial Page screenshot"> |
+| 404 Error Page | Lost Page (fictional) — friendly message, home button and search box | https://sajidmahmud24k-ai.github.io/portfolio-demos/error-404/ | <img src="screenshots/error-404-desktop.png" width="240" alt="404 Error Page screenshot"> |
+| Thank-You Page | Thank You (fictional) — confirmation message, next steps and home button | https://sajidmahmud24k-ai.github.io/portfolio-demos/thank-you/ | <img src="screenshots/thank-you-desktop.png" width="240" alt="Thank-You Page screenshot"> |
+| Login Page Design | Demo Login (fictional) — form design only, visual only, no real login | https://sajidmahmud24k-ai.github.io/portfolio-demos/login/ | <img src="screenshots/login-desktop.png" width="240" alt="Login Page Design screenshot"> |
+| Signup Page Design | Demo Signup (fictional) — form design only, visual only, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/signup/ | <img src="screenshots/signup-desktop.png" width="240" alt="Signup Page Design screenshot"> |
+| Checkout Page Design | Demo Checkout (fictional) — order summary, form design only, no real payment | https://sajidmahmud24k-ai.github.io/portfolio-demos/checkout/ | <img src="screenshots/checkout-desktop.png" width="240" alt="Checkout Page Design screenshot"> |
+| Cart Page | Demo Cart (fictional) — cart items, quantity buttons, total, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/cart/ | <img src="screenshots/cart-desktop.png" width="240" alt="Cart Page screenshot"> |
+| Wishlist Page | Demo Wishlist (fictional) — saved items grid, remove button, localStorage only | https://sajidmahmud24k-ai.github.io/portfolio-demos/wishlist/ | <img src="screenshots/wishlist-desktop.png" width="240" alt="Wishlist Page screenshot"> |
+| Search Results Page | Demo Search (fictional) — search box, result cards and filters design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-results/ | <img src="screenshots/search-results-desktop.png" width="240" alt="Search Results Page screenshot"> |
+| Product Detail Page | Demo Shop (fictional) — image, price, description and add-to-cart button design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/product-detail/ | <img src="screenshots/product-detail-desktop.png" width="240" alt="Product Detail Page screenshot"> |
+| Blog Post Page | Dhaka Stories (fictional) — title, author, date, paragraphs and related posts | https://sajidmahmud24k-ai.github.io/portfolio-demos/blog-post/ | <img src="screenshots/blog-post-desktop.png" width="240" alt="Blog Post Page screenshot"> |
+| Event Ticket Page | Dhaka Music Night 2027 (fictional) — ticket tiers, price list and buy buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-ticket/ | <img src="screenshots/event-ticket-desktop.png" width="240" alt="Event Ticket Page screenshot"> |
+| Course Landing Page | Web Basics Course (fictional) — lessons list, instructor card and enrol button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/course/ | <img src="screenshots/course-desktop.png" width="240" alt="Course Landing Page screenshot"> |
+| Webinar Landing Page | Learn Responsive Design (fictional) — date, speaker, countdown and register form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/webinar/ | <img src="screenshots/webinar-desktop.png" width="240" alt="Webinar Landing Page screenshot"> |
+| App Landing Page | FreshBazar App (fictional) — phone mockup, features list and download buttons (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/app-landing/ | <img src="screenshots/app-landing-desktop.png" width="240" alt="App Landing Page screenshot"> |
+| SaaS Landing Page | TaskFlow (fictional) — hero, features, pricing and FAQ (front-end only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/saas/ | <img src="screenshots/saas-desktop.png" width="240" alt="SaaS Landing Page screenshot"> |
+| Charity Landing Page | Alor Asha Foundation (fictional) — mission, impact numbers and donate button (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/charity/ | <img src="screenshots/charity-desktop.png" width="240" alt="Charity Landing Page screenshot"> |
+| Pet Shop Landing Page | Happy Paws Pet Shop (fictional) — product grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/pet-shop/ | <img src="screenshots/pet-shop-desktop.png" width="240" alt="Pet Shop Landing Page screenshot"> |
+| Plant Nursery Landing Page | Green Leaf Nursery (fictional) — plant grid, care tips and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plant-nursery/ | <img src="screenshots/plant-nursery-desktop.png" width="240" alt="Plant Nursery Landing Page screenshot"> |
+| Stationery Shop Landing Page | Boi Khata Stationery (fictional) — product grid, categories and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/stationery/ | <img src="screenshots/stationery-desktop.png" width="240" alt="Stationery Shop Landing Page screenshot"> |
+| Gift Shop Landing Page | Upahar Gift Shop (fictional) — product grid, categories and WhatsApp button (demo button) | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ | <img src="screenshots/gift-shop-desktop.png" width="240" alt="Gift Shop Landing Page screenshot"> |
+| Sports Club Landing Page | Dhaka Stars Sports Club (fictional) — teams, schedule and membership form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ | <img src="screenshots/sports-club-desktop.png" width="240" alt="Sports Club Landing Page screenshot"> |
+| Music Band Landing Page | Sur Band (fictional) — band photo placeholder, songs list, events and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ | <img src="screenshots/music-band-desktop.png" width="240" alt="Music Band Landing Page screenshot"> |
+| Dance Academy Landing Page | Nritya Academy — classes, fees, schedule and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ | <img src="screenshots/dance-academy-desktop.png" width="240" alt="Dance Academy Landing Page screenshot"> |
+| Driving School Landing Page | Safe Drive Driving School — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ | <img src="screenshots/driving-school-desktop.png" width="240" alt="Driving School Landing Page screenshot"> |
+| Computer Training Centre Landing Page | TechSkill Computer Training Centre — courses, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ | <img src="screenshots/computer-training-desktop.png" width="240" alt="Computer Training Centre Landing Page screenshot"> |
+| Language Learning Landing Page | Bhasha Shikhi Language Academy — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/language-learning/ | <img src="screenshots/language-learning-desktop.png" width="240" alt="Language Learning Landing Page screenshot"> |
+| Yoga Studio Landing Page | Shanti Yoga Studio — classes, schedule, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/yoga-studio/ | <img src="screenshots/yoga-studio-desktop.png" width="240" alt="Yoga Studio Landing Page screenshot"> |
+| Salon / Beauty Parlour Landing Page | Rupkotha Salon & Beauty Parlour — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/salon/ | <img src="screenshots/salon-desktop.png" width="240" alt="Salon / Beauty Parlour Landing Page screenshot"> |
+| Cleaning Service Landing Page | CleanHome Cleaning Service — services, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/cleaning-service/ | <img src="screenshots/cleaning-service-desktop.png" width="240" alt="Cleaning Service Landing Page screenshot"> |
+| Plumbing Service Landing Page | FastFix Plumbing Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/plumbing-service/ | <img src="screenshots/plumbing-service-desktop.png" width="240" alt="Plumbing Service Landing Page screenshot"> |
+| Electrician Service Landing Page | BrightLight Electrician Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/electrician-service/ | <img src="screenshots/electrician-service-desktop.png" width="240" alt="Electrician Service Landing Page screenshot"> |
+| Moving Service Landing Page | EasyMove Moving Service — services, price list and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/moving-service/ | <img src="screenshots/moving-service-desktop.png" width="240" alt="Moving Service Landing Page screenshot"> |
+| Laundry Service Landing Page | FreshWash Laundry Service — services, price list and order form | https://sajidmahmud24k-ai.github.io/portfolio-demos/laundry-service/ | <img src="screenshots/laundry-service-desktop.png" width="240" alt="Laundry Service Landing Page screenshot"> |
+| Catering Service Landing Page | Shahi Catering Service — menu, packages and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/catering-service/ | <img src="screenshots/catering-service-desktop.png" width="240" alt="Catering Service Landing Page screenshot"> |
+| Photography Service Landing Page | LensKotha Photography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/photography-service/ | <img src="screenshots/photography-service-desktop.png" width="240" alt="Photography Service Landing Page screenshot"> |
+| Videography Service Landing Page | ChobiGhor Videography — packages, price list and booking form | https://sajidmahmud24k-ai.github.io/portfolio-demos/videography-service/ | <img src="screenshots/videography-service-desktop.png" width="240" alt="Videography Service Landing Page screenshot"> |
+| Event Management Landing Page | Utsab Event Management — services, past events and quote form | https://sajidmahmud24k-ai.github.io/portfolio-demos/event-management/ | <img src="screenshots/event-management-desktop.png" width="240" alt="Event Management Landing Page screenshot"> |
+| Interior Design Landing Page | Sobuj Interior Design — portfolio grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/interior-design/ | <img src="screenshots/interior-design-desktop.png" width="240" alt="Interior Design Landing Page screenshot"> |
+| Architecture Landing Page | Dhaka Architects — project grid, services and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/architecture/ | <img src="screenshots/architecture-desktop.png" width="240" alt="Architecture Landing Page screenshot"> |
+| Law Firm Landing Page | Ain Kotha Law Firm — practice areas, lawyer cards and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/law-firm/ | <img src="screenshots/law-firm-desktop.png" width="240" alt="Law Firm Landing Page screenshot"> |
+| Accounting Firm Landing Page | Hishab Accounting Firm — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/accounting-firm/ | <img src="screenshots/accounting-firm-desktop.png" width="240" alt="Accounting Firm Landing Page screenshot"> |
+| Consultancy Landing Page | Smart Consultancy — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/consultancy/ | <img src="screenshots/consultancy-desktop.png" width="240" alt="Consultancy Landing Page screenshot"> |
+| Digital Marketing Landing Page | Digital Dhaka Marketing — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/digital-marketing/ | <img src="screenshots/digital-marketing-desktop.png" width="240" alt="Digital Marketing Landing Page screenshot"> |
+| SEO Service Landing Page | RankUp SEO Service — services, process and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/seo-service/ | <img src="screenshots/seo-service-desktop.png" width="240" alt="SEO Service Landing Page screenshot"> |
+| Social Media Service Landing Page | SocialBoost Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/social-media-service/ | <img src="screenshots/social-media-service-desktop.png" width="240" alt="Social Media Service Landing Page screenshot"> |
+| Content Writing Landing Page | Lekha Content Writing — services, samples and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/content-writing/ | <img src="screenshots/content-writing-desktop.png" width="240" alt="Content Writing Landing Page screenshot"> |
+| Translation Service Landing Page | Bhasha Translation Service — languages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/translation-service/ | <img src="screenshots/translation-service-desktop.png" width="240" alt="Translation Service Landing Page screenshot"> |
+| CV Writing Service Landing Page | CV Pro Writing Service — packages, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/cv-writing-service/ | <img src="screenshots/cv-writing-service-desktop.png" width="240" alt="CV Writing Service Landing Page screenshot"> |
+| Data Entry Service Landing Page | DataCare Entry Service — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/data-entry-service/ | <img src="screenshots/data-entry-service-desktop.png" width="240" alt="Data Entry Service Landing Page screenshot"> |
+| Virtual Assistant Landing Page | Virtual Sathi Assistant — services, price list and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/virtual-assistant/ | <img src="screenshots/virtual-assistant-desktop.png" width="240" alt="Virtual Assistant Landing Page screenshot"> |
+| Online Shop Homepage | Bazar Online Shop — hero banner, categories and featured products | https://sajidmahmud24k-ai.github.io/portfolio-demos/online-shop/ | <img src="screenshots/online-shop-desktop.png" width="240" alt="Online Shop Homepage screenshot"> |
+| Single Product Landing Page | AquaPure Water Filter — hero, benefits, price and FAQ | https://sajidmahmud24k-ai.github.io/portfolio-demos/single-product/ | <img src="screenshots/single-product-desktop.png" width="240" alt="Single Product Landing Page screenshot"> |
+| Waitlist Page | FreshSip Waitlist — email input, thank-you note, no real signup | https://sajidmahmud24k-ai.github.io/portfolio-demos/waitlist/ | <img src="screenshots/waitlist-desktop.png" width="240" alt="Waitlist Page screenshot"> |
+| Maintenance Page | Green Leaf Shop — "we are fixing the site" message and return time | https://sajidmahmud24k-ai.github.io/portfolio-demos/maintenance/ | <img src="screenshots/maintenance-desktop.png" width="240" alt="Maintenance Page screenshot"> |
+| Age Verification Page | Demo Age Check — yes/no buttons design only | https://sajidmahmud24k-ai.github.io/portfolio-demos/age-verification/ | <img src="screenshots/age-verification-desktop.png" width="240" alt="Age Verification Page screenshot"> |
+| Cookie Notice Bar | Demo Cookie Bar — accept/decline buttons with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/cookie-notice/ | <img src="screenshots/cookie-notice-desktop.png" width="240" alt="Cookie Notice Bar screenshot"> |
+| Dark / Light Mode Toggle | Demo Theme Switch — one page with a working theme switch | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-light-toggle/ | <img src="screenshots/dark-light-toggle-desktop.png" width="240" alt="Dark / Light Mode Toggle screenshot"> |
+| Sticky Header | Demo Sticky Header — header that stays on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-header/ | <img src="screenshots/sticky-header-desktop.png" width="240" alt="Sticky Header screenshot"> |
+| Mobile Menu | Demo Mobile Menu — hamburger menu that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/mobile-menu/ | <img src="screenshots/mobile-menu-desktop.png" width="240" alt="Mobile Menu screenshot"> |
+| Image Slider | Demo Image Slider — 3 colour-panel slides with next/previous buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/image-slider/ | <img src="screenshots/image-slider-desktop.png" width="240" alt="Image Slider screenshot"> |
+| Tabs | Demo Tabs — 3 tabs switching content with basic JavaScript | https://sajidmahmud24k-ai.github.io/portfolio-demos/tabs/ | <img src="screenshots/tabs-desktop.png" width="240" alt="Tabs screenshot"> |
+| Accordion FAQ | Demo Accordion FAQ — questions that expand and collapse | https://sajidmahmud24k-ai.github.io/portfolio-demos/accordion-faq/ | <img src="screenshots/accordion-faq-desktop.png" width="240" alt="Accordion FAQ screenshot"> |
+| Countdown Timer | Demo Countdown Timer — reusable countdown to any date | https://sajidmahmud24k-ai.github.io/portfolio-demos/countdown-timer/ | <img src="screenshots/countdown-timer-desktop.png" width="240" alt="Countdown Timer screenshot"> |
+| Form Validation | Demo Form Validation — name/email/message checks | https://sajidmahmud24k-ai.github.io/portfolio-demos/form-validation/ | <img src="screenshots/form-validation-desktop.png" width="240" alt="Form Validation screenshot"> |
+| Search Filter | Demo Search Filter — product list filtered by typing | https://sajidmahmud24k-ai.github.io/portfolio-demos/search-filter/ | <img src="screenshots/search-filter-desktop.png" width="240" alt="Search Filter screenshot"> |
+| Sort | Demo Sort — product list sorted by price | https://sajidmahmud24k-ai.github.io/portfolio-demos/sort/ | <img src="screenshots/sort-desktop.png" width="240" alt="Sort screenshot"> |
+| Load More | Demo Load More — 6 items shown, load more reveals 6 more | https://sajidmahmud24k-ai.github.io/portfolio-demos/load-more/ | <img src="screenshots/load-more-desktop.png" width="240" alt="Load More screenshot"> |
+| Back to Top Button | Demo Back to Top — button appears on scroll | https://sajidmahmud24k-ai.github.io/portfolio-demos/back-to-top/ | <img src="screenshots/back-to-top-desktop.png" width="240" alt="Back to Top Button screenshot"> |
+| Scroll Progress Bar | Demo Scroll Progress — top bar showing reading progress | https://sajidmahmud24k-ai.github.io/portfolio-demos/scroll-progress/ | <img src="screenshots/scroll-progress-desktop.png" width="240" alt="Scroll Progress Bar screenshot"> |
+| Sticky Sidebar | Demo Sticky Sidebar — sidebar that follows scroll on desktop | https://sajidmahmud24k-ai.github.io/portfolio-demos/sticky-sidebar/ | <img src="screenshots/sticky-sidebar-desktop.png" width="240" alt="Sticky Sidebar screenshot"> |
+| Responsive Table | Demo Responsive Table — table that scrolls on mobile | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-table/ | <img src="screenshots/responsive-table-desktop.png" width="240" alt="Responsive Table screenshot"> |
+| Responsive Grid | Demo Responsive Grid — cards reflow from 3 columns to 1 column | https://sajidmahmud24k-ai.github.io/portfolio-demos/responsive-grid/ | <img src="screenshots/responsive-grid-desktop.png" width="240" alt="Responsive Grid screenshot"> |
+| Print-Friendly Page | Demo Print Friendly — a page with a print stylesheet | https://sajidmahmud24k-ai.github.io/portfolio-demos/print-friendly/ | <img src="screenshots/print-friendly-desktop.png" width="240" alt="Print-Friendly Page screenshot"> |
+| Email Template | Demo Email Template — simple HTML email layout, tables and inline CSS | https://sajidmahmud24k-ai.github.io/portfolio-demos/email-template/ | <img src="screenshots/email-template-desktop.png" width="240" alt="Email Template screenshot"> |
+| Newsletter Signup | Demo Newsletter Signup — form design only with a thank-you note | https://sajidmahmud24k-ai.github.io/portfolio-demos/newsletter-signup/ | <img src="screenshots/newsletter-signup-desktop.png" width="240" alt="Newsletter Signup screenshot"> |
+| Popup Modal | Demo Popup Modal — a modal that opens and closes | https://sajidmahmud24k-ai.github.io/portfolio-demos/popup-modal/ | <img src="screenshots/popup-modal-desktop.png" width="240" alt="Popup Modal screenshot"> |
+| Toast Notification | Demo Toast Notification — a small message that appears and fades | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ | <img src="screenshots/toast-notification-desktop.png" width="240" alt="Toast Notification screenshot"> |
+| Tooltip | Demo Tooltip — hover tooltips on buttons with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ | <img src="screenshots/tooltip-desktop.png" width="240" alt="Tooltip screenshot"> |
+| Hover Card | Demo Hover Card — cards that lift and shadow on hover | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ | <img src="screenshots/hover-card-desktop.png" width="240" alt="Hover Card screenshot"> |
+| Animated Button | Demo Animated Button — buttons with hover animations, CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ | <img src="screenshots/animated-button-desktop.png" width="240" alt="Animated Button screenshot"> |
+| Gradient Hero | Demo Gradient Hero — a hero section with a CSS gradient background | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ | <img src="screenshots/gradient-hero-desktop.png" width="240" alt="Gradient Hero screenshot"> |
+| Glassmorphism Card | Demo Glassmorphism Card — frosted-glass cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ | <img src="screenshots/glassmorphism-card-desktop.png" width="240" alt="Glassmorphism Card screenshot"> |
+| Neumorphism Card | Demo Neumorphism Card — soft-shadow cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/neumorphism-card/ | <img src="screenshots/neumorphism-card-desktop.png" width="240" alt="Neumorphism Card screenshot"> |
+| Minimal Portfolio | Tanvir Hasan — one-column layout, big type and whitespace | https://sajidmahmud24k-ai.github.io/portfolio-demos/minimal-portfolio/ | <img src="screenshots/minimal-portfolio-desktop.png" width="240" alt="Minimal Portfolio screenshot"> |
+| Bold Portfolio | Rahim Uddin — big colours, big type, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ | <img src="screenshots/bold-portfolio-desktop.png" width="240" alt="Bold Portfolio screenshot"> |
+| Dark Portfolio | Nusrat Jahan — dark background, light text, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ | <img src="screenshots/dark-portfolio-desktop.png" width="240" alt="Dark Portfolio screenshot"> |
+| Light Portfolio | Arif Hossain — white background, pastel accents, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ | <img src="screenshots/light-portfolio-desktop.png" width="240" alt="Light Portfolio screenshot"> |
 
 ## What to click
 
