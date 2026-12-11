@@ -2,7 +2,7 @@
 
 Real screenshots of the practice-concept demos in this repo. Every demo is a practice concept — not client work.
 
-## Covered so far — 102 of 138 demos
+## Covered so far — 121 of 138 demos
 
 | Demo | Files |
 |---|---|
@@ -81,26 +81,45 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | login | login-desktop.png |
 | maintenance | maintenance-desktop.png |
 | minimal-portfolio | minimal-portfolio-desktop.png |
+| mobile-menu | mobile-menu-desktop.png |
+| mobile-repair | mobile-repair-desktop.png |
 | mosque-madrasa | mosque-madrasa-desktop.png |
+| moving-service | moving-service-desktop.png |
 | music-band | music-band-desktop.png |
+| neumorphism-card | neumorphism-card-desktop.png |
+| new-year-2027 | new-year-2027-desktop.png |
 | news | news-desktop.png |
+| newsletter-signup | newsletter-signup-desktop.png |
 | ngo | ngo-desktop.png |
+| online-shop | online-shop-desktop.png |
 | pet-shop | pet-shop-desktop.png |
 | pharmacy | pharmacy-desktop.png |
 | photography | photography-desktop.png |
+| photography-service | photography-service-desktop.png |
 | plant-nursery | plant-nursery-desktop.png |
+| plumbing-service | plumbing-service-desktop.png |
+| popup-modal | popup-modal-desktop.png |
 | portfolio | portfolio-desktop.png, portfolio-mobile.png |
 | pricing | pricing-desktop.png |
+| print-friendly | print-friendly-desktop.png |
 | product-detail | product-detail-desktop.png |
+| product-launch | product-launch-desktop.png |
 | real-estate | real-estate-desktop.png |
 | recipe | recipe-desktop.png |
+| responsive-table | responsive-table-desktop.png |
 | restaurant | restaurant-desktop.png, restaurant-mobile.png |
 | resume | resume-desktop.png |
 | saas | saas-desktop.png |
 | salon | salon-desktop.png |
 | school | school-desktop.png |
+| scroll-progress | scroll-progress-desktop.png |
+| search-filter | search-filter-desktop.png |
 | search-results | search-results-desktop.png |
+| seo-service | seo-service-desktop.png |
+| services | services-desktop.png |
 | signup | signup-desktop.png |
+| single-product | single-product-desktop.png |
+| social-media-service | social-media-service-desktop.png |
 | tea-stall | tea-stall-desktop.png |
 | testimonial | testimonial-desktop.png |
 | thank-you | thank-you-desktop.png |
@@ -115,4 +134,4 @@ Notes:
 
 ## Still missing
 
-36 of 138 demos have no screenshot yet. This folder will grow as more real screenshots are made. No screenshot here is a placeholder or a mock-up.
+17 of 138 demos have no screenshot yet. This folder will grow as more real screenshots are made. No screenshot here is a placeholder or a mock-up.
