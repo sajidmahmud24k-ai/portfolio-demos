@@ -2,26 +2,46 @@
 
 Real screenshots of the practice-concept demos in this repo. Every demo is a practice concept — not client work.
 
-## Covered so far — 62 of 138 demos
+## Covered so far — 82 of 138 demos
 
 | Demo | Files |
 |---|---|
+| about | about-desktop.png |
+| accounting-firm | accounting-firm-desktop.png |
+| age-verification | age-verification-desktop.png |
 | app-landing | app-landing-desktop.png |
 | architecture | architecture-desktop.png |
 | bakery | bakery-desktop.png |
+| barber | barber-desktop.png |
 | before-after-fix | before-after-broken-mobile.png, before-after-fixed-desktop.png, before-after-fixed-mobile.png, before-after-side-by-side-mobile.png |
 | blog | blog-desktop.png |
 | blog-post | blog-post-desktop.png |
+| bold-portfolio | bold-portfolio-desktop.png |
 | book-shop | book-shop-desktop.png |
 | business-card | business-card-desktop.png |
 | car-rental | car-rental-desktop.png |
 | cart | cart-desktop.png |
+| catering-service | catering-service-desktop.png |
 | charity | charity-desktop.png |
 | checkout | checkout-desktop.png |
+| cleaning-service | cleaning-service-desktop.png |
 | clinic | clinic-desktop.png |
 | coffee | coffee-desktop.png |
 | coming-soon | coming-soon-desktop.png, coming-soon-mobile.png |
+| computer-training | computer-training-desktop.png |
+| consultancy | consultancy-desktop.png |
+| contact | contact-desktop.png |
+| content-writing | content-writing-desktop.png |
+| countdown-timer | countdown-timer-desktop.png |
 | course | course-desktop.png |
+| cv-writing-service | cv-writing-service-desktop.png |
+| dance-academy | dance-academy-desktop.png |
+| dark-portfolio | dark-portfolio-desktop.png |
+| data-entry-service | data-entry-service-desktop.png |
+| digital-marketing | digital-marketing-desktop.png |
+| driving-school | driving-school-desktop.png |
+| eid-greeting | eid-greeting-desktop.png |
+| electrician-service | electrician-service-desktop.png |
 | electronics | electronics-desktop.png |
 | error-404 | error-404-desktop.png |
 | event-ticket | event-ticket-desktop.png |
@@ -75,4 +95,4 @@ Notes:
 
 ## Still missing
 
-76 of 138 demos have no screenshot yet. This folder will grow as more real screenshots are made. No screenshot here is a placeholder or a mock-up.
+56 of 138 demos have no screenshot yet. This folder will grow as more real screenshots are made. No screenshot here is a placeholder or a mock-up.
