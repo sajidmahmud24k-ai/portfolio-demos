@@ -2,7 +2,7 @@
 
 Real screenshots of the practice-concept demos in this repo. Every demo is a practice concept — not client work.
 
-## Covered so far — 121 of 138 demos
+## Covered so far — 138 of 138 demos
 
 | Demo | Files |
 |---|---|
@@ -106,6 +106,7 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | product-launch | product-launch-desktop.png |
 | real-estate | real-estate-desktop.png |
 | recipe | recipe-desktop.png |
+| responsive-grid | responsive-grid-desktop.png |
 | responsive-table | responsive-table-desktop.png |
 | restaurant | restaurant-desktop.png, restaurant-mobile.png |
 | resume | resume-desktop.png |
@@ -120,11 +121,27 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | signup | signup-desktop.png |
 | single-product | single-product-desktop.png |
 | social-media-service | social-media-service-desktop.png |
+| sort | sort-desktop.png |
+| sports-club | sports-club-desktop.png |
+| stationery | stationery-desktop.png |
+| sticky-header | sticky-header-desktop.png |
+| sticky-sidebar | sticky-sidebar-desktop.png |
+| student | student-desktop.png |
+| tabs | tabs-desktop.png |
+| tailor | tailor-desktop.png |
 | tea-stall | tea-stall-desktop.png |
 | testimonial | testimonial-desktop.png |
 | thank-you | thank-you-desktop.png |
+| toast-notification | toast-notification-desktop.png |
+| tooltip | tooltip-desktop.png |
+| translation-service | translation-service-desktop.png |
 | travel-agency | travel-agency-desktop.png |
+| tutoring | tutoring-desktop.png |
+| videography-service | videography-service-desktop.png |
+| virtual-assistant | virtual-assistant-desktop.png |
+| waitlist | waitlist-desktop.png |
 | webinar | webinar-desktop.png |
+| wedding-invitation | wedding-invitation-desktop.png |
 | wishlist | wishlist-desktop.png |
 | yoga-studio | yoga-studio-desktop.png |
 
@@ -132,6 +149,6 @@ Notes:
 - `before-after-side-by-side-mobile.png` is a side-by-side composite made from the broken and fixed mobile screenshots, not a single page capture.
 - The food-shop screenshots show the Modhumoti practice-concept demo, including the ISO badge that is part of that demo's design. It is a practice concept, not a real business site.
 
-## Still missing
+## All 138 demos covered
 
-17 of 138 demos have no screenshot yet. This folder will grow as more real screenshots are made. No screenshot here is a placeholder or a mock-up.
+Every demo in this repo now has at least one real desktop screenshot in this folder. No screenshot here is a placeholder or a mock-up.
