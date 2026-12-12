@@ -149,7 +149,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Bold Portfolio | Rahim Uddin — big colours, big type, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/bold-portfolio/ | <img src="screenshots/bold-portfolio-desktop.png" width="240" alt="Bold Portfolio screenshot"> |
 | Dark Portfolio | Nusrat Jahan — dark background, light text, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/dark-portfolio/ | <img src="screenshots/dark-portfolio-desktop.png" width="240" alt="Dark Portfolio screenshot"> |
 | Light Portfolio | Arif Hossain — white background, pastel accents, one page | https://sajidmahmud24k-ai.github.io/portfolio-demos/light-portfolio/ | <img src="screenshots/light-portfolio-desktop.png" width="240" alt="Light Portfolio screenshot"> |
-| BMI Calculator | Height and weight checker — BMI value, category and colour bar | https://sajidmahmud24k-ai.github.io/portfolio-demos/bmi-calculator/ |  |
+| BMI Calculator | Height and weight checker — BMI value, category and colour bar | https://sajidmahmud24k-ai.github.io/portfolio-demos/bmi-calculator/ | <img src="screenshots/bmi-calculator-desktop.png" width="240" alt="BMI Calculator screenshot"> |
 
 ## What to click
 
