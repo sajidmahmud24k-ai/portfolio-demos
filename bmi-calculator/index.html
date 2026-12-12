@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo BMI Calculator — Height and Weight Checker</title>
+<meta name="description" content="Demo BMI calculator — type height and weight to see a BMI value and category. A practice-concept page, front-end only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b3d20'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5c542'%3EB%3C/text%3E%3C/svg%3E">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #1f2937; background: #f9fafb; line-height: 1.6; }
+  img, table { max-width: 100%; }
+  header { background: #0b3d20; color: #fff; padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+  header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+  header h1 span { color: #f5c542; }
+  nav a { color: #fff; text-decoration: none; margin-left: 18px; font-size: 0.95rem; }
+  nav a:hover { text-decoration: underline; }
+  .menu-toggle { display: none; background: none; border: 1px solid #fff; color: #fff; border-radius: 6px; padding: 6px 12px; font-size: 1rem; cursor: pointer; }
+  .hero { background: linear-gradient(135deg, #0b3d20, #14632f); color: #fff; text-align: center; padding: 70px 20px; }
+  .hero h2 { font-size: 2.2rem; margin-bottom: 12px; }
+  .hero h2 span { color: #f5c542; }
+  .hero p { font-size: 1.1rem; max-width: 560px; margin: 0 auto 24px; }
+  section { padding: 50px 20px; max-width: 960px; margin: 0 auto; }
+  h3 { text-align: center; font-size: 1.6rem; margin-bottom: 8px; color: #0b3d20; }
+  .sub { text-align: center; color: #6b7280; margin-bottom: 30px; }
+  form { max-width: 480px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  form label { display: block; margin-bottom: 4px; font-weight: bold; }
+  form input { width: 100%; padding: 10px; margin-bottom: 14px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; }
+  form button { width: 100%; padding: 12px; background: #0b3d20; color: #f5c542; border: none; border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer; }
+  form button:hover { background: #14632f; }
+  .error { display: none; color: #b91c1c; font-weight: bold; text-align: center; margin-top: 14px; }
+  .result { display: none; max-width: 480px; margin: 24px auto 0; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); text-align: center; }
+  .result .bmi-value { font-size: 2.6rem; font-weight: bold; color: #0b3d20; line-height: 1.2; }
+  .result .bmi-label { color: #6b7280; font-size: 0.95rem; }
+  .result .bmi-cat { font-size: 1.25rem; font-weight: bold; margin: 6px 0 18px; }
+  .bar-wrap { position: relative; margin: 26px 0 8px; }
+  .bar { display: flex; height: 16px; border-radius: 8px; overflow: hidden; }
+  .bar .seg-under { background: #38bdf8; }
+  .bar .seg-normal { background: #22c55e; }
+  .bar .seg-over { background: #f5c542; }
+  .bar .seg-obese { background: #ef4444; }
+  .marker { position: absolute; top: -8px; width: 4px; height: 32px; background: #111827; border-radius: 2px; transform: translateX(-50%); }
+  .bar-labels { display: flex; font-size: 0.72rem; color: #6b7280; margin-top: 6px; }
+  .bar-labels span { text-align: center; }
+  .contact { text-align: center; }
+  .contact p { margin-bottom: 10px; }
+  .note { font-size: 0.85rem; color: #6b7280; }
+  footer { background: #0b3d20; color: #fff; text-align: center; padding: 24px 20px; }
+  footer a { color: #f5c542; }
+  footer .note { color: #d1d5db; }
+  @media (max-width: 640px) {
+    .menu-toggle { display: block; }
+    nav { display: none; width: 100%; }
+    nav.open { display: block; }
+    nav a { display: block; margin: 8px 0; }
+    .hero h2 { font-size: 1.6rem; }
+    .bar-labels { font-size: 0.62rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Demo <span>BMI Calculator</span></h1>
+  <button class="menu-toggle">Menu</button>
+  <nav>
+<a href="#home">Home</a><a href="#demo">Calculator</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <h2>Check your <span>BMI</span></h2>
+  <p>Type your height and weight, press Calculate, and see your BMI value and category. Nothing is saved or sent anywhere.</p>
+</section>
+
+<section id="demo">
+  <h3>BMI calculator</h3>
+  <p class="sub">Front-end demo only — the calculation happens in your browser.</p>
+  <form id="bmi-form">
+    <label for="height">Height (cm)</label>
+    <input type="number" id="height" placeholder="e.g. 170" min="50" max="250" step="any">
+    <label for="weight">Weight (kg)</label>
+    <input type="number" id="weight" placeholder="e.g. 65" min="10" max="300" step="any">
+    <button type="submit">Calculate</button>
+    <p class="error" id="bmi-error">Please type a height between 50 and 250 cm and a weight between 10 and 300 kg.</p>
+  </form>
+
+  <div class="result" id="bmi-result">
+    <p class="bmi-label">Your BMI</p>
+    <p class="bmi-value" id="bmi-value">0.0</p>
+    <p class="bmi-cat" id="bmi-cat">Normal</p>
+    <div class="bar-wrap">
+      <div class="bar">
+        <div class="seg-under" style="width:17.3%"></div>
+        <div class="seg-normal" style="width:24.6%"></div>
+        <div class="seg-over" style="width:19.2%"></div>
+        <div class="seg-obese" style="width:38.9%"></div>
+      </div>
+      <div class="marker" id="bmi-marker" style="left:50%"></div>
+      <div class="bar-labels">
+        <span style="width:17.3%">Underweight</span>
+        <span style="width:24.6%">Normal</span>
+        <span style="width:19.2%">Overweight</span>
+        <span style="width:38.9%">Obese</span>
+      </div>
+    </div>
+    <p class="note">Standard BMI categories: under 18.5 underweight, 18.5–24.9 normal, 25–29.9 overweight, 30 and above obese.</p>
+  </div>
+
+  <p class="note" style="text-align:center;margin-top:20px;">For practice only, not medical advice. Your numbers stay in your browser — nothing is saved or sent.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h3>Contact</h3>
+  <p>Demo BMI Calculator — a fictional page for this demo.</p>
+  <p>Email: hello@example.com (demo address — not a real address).</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+</section>
+<footer>
+  <p>Demo BMI Calculator</p>
+  <p class="note">Practice concept — not client work. Built with HTML, CSS and JavaScript.</p>
+  <p><a href="https://sajidmahmud24k-ai.github.io/portfolio-demos/">Back to all demos</a></p>
+  <p><a href="https://www.fiverr.com/sajidmahmud24k">Fiverr</a> &middot; <a href="https://contra.com/sajid_mahmoud_tm3mitts/work">Contra</a> &middot; <a href="https://www.linkedin.com/in/sajid-mahmud-148ba0454">LinkedIn</a></p>
+</footer>
+<script>
+  document.querySelector('.menu-toggle').addEventListener('click', function() {
+    document.querySelector('nav').classList.toggle('open');
+  });
+
+  document.getElementById('bmi-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var heightCm = parseFloat(document.getElementById('height').value);
+    var weightKg = parseFloat(document.getElementById('weight').value);
+    var error = document.getElementById('bmi-error');
+    var result = document.getElementById('bmi-result');
+
+    if (isNaN(heightCm) || isNaN(weightKg) ||
+        heightCm < 50 || heightCm > 250 ||
+        weightKg < 10 || weightKg > 300) {
+      error.style.display = 'block';
+      result.style.display = 'none';
+      return;
+    }
+    error.style.display = 'none';
+
+    var heightM = heightCm / 100;
+    var bmi = weightKg / (heightM * heightM);
+
+    var category, color;
+    if (bmi < 18.5) { category = 'Underweight'; color = '#0284c7'; }
+    else if (bmi < 25) { category = 'Normal'; color = '#16a34a'; }
+    else if (bmi < 30) { category = 'Overweight'; color = '#b45309'; }
+    else { category = 'Obese'; color = '#dc2626'; }
+
+    document.getElementById('bmi-value').textContent = bmi.toFixed(1);
+    var catEl = document.getElementById('bmi-cat');
+    catEl.textContent = category;
+    catEl.style.color = color;
+
+    // Bar scale runs from BMI 14 (left edge) to BMI 40 (right edge).
+    var pct = (bmi - 14) / (40 - 14) * 100;
+    if (pct < 0) { pct = 0; }
+    if (pct > 100) { pct = 100; }
+    document.getElementById('bmi-marker').style.left = pct + '%';
+
+    result.style.display = 'block';
+  });
+</script>
+</body>
+</html>
