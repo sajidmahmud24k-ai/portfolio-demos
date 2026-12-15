@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Studio — Digital Agency Landing Page (Practice Demo)</title>
+<meta name="description" content="Practice-concept landing page for a fictional digital agency: hero, services, work, pricing, FAQ and contact. Responsive HTML, CSS and JavaScript.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#070b16;--card:#0e1628;--line:#1d2a47;--txt:#eef2fb;--mut:#9db0d0;--acc:#6d5cff;--acc2:#22d3ee}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:50;background:rgba(7,11,22,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navin{max-width:1140px;margin:auto;display:flex;align-items:center;gap:26px;padding:16px 20px}
+.logo{font-weight:900;font-size:20px;letter-spacing:.5px}.logo span{color:var(--acc2)}
+.navin .links{margin-left:auto;display:flex;gap:24px;font-size:15px;color:var(--mut)}
+.navin .links a:hover{color:#fff}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff;font-weight:700;padding:12px 24px;border-radius:99px;border:0;cursor:pointer;font-size:15px}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--txt)}
+.hero{max-width:1140px;margin:auto;padding:84px 20px 60px;text-align:center}
+.badge{display:inline-block;border:1px solid var(--line);color:var(--mut);padding:6px 14px;border-radius:99px;font-size:13px;margin-bottom:22px}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.12;letter-spacing:-.5px}
+h1 .g{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mut);max-width:620px;margin:20px auto 30px;font-size:17px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:52px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 26px;min-width:160px}
+.stat b{font-size:26px;display:block}.stat span{color:var(--mut);font-size:13px}
+section{max-width:1140px;margin:auto;padding:56px 20px}
+h2{font-size:clamp(26px,4vw,38px);text-align:center}
+.lead{color:var(--mut);text-align:center;max-width:560px;margin:12px auto 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px}
+.card h3{margin-bottom:8px}.card p{color:var(--mut);font-size:15px}
+.work .card{padding:0;overflow:hidden}
+.thumb{height:150px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:#fff}
+.t1{background:linear-gradient(135deg,#14532d,#22c55e)}.t2{background:linear-gradient(135deg,#7c2d12,#f97316)}.t3{background:linear-gradient(135deg,#1e3a8a,#38bdf8)}
+.work .card div.txt{padding:20px 22px}
+.price .card{text-align:center}
+.price .amt{font-size:36px;font-weight:900;margin:10px 0}
+.price ul{list-style:none;color:var(--mut);font-size:15px;margin:14px 0 22px}
+.price li{padding:5px 0}
+.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{color:var(--mut);margin-top:8px;font-size:15px}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px;text-align:center}
+.contact p{color:var(--mut);margin:10px auto 24px;max-width:480px}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--mut);padding:28px 20px;font-size:14px}
+footer a{color:var(--acc2)}
+@media(max-width:640px){.navin .links{display:none}.hero{padding-top:56px}}
+</style>
+</head>
+<body>
+<nav><div class="navin">
+<div class="logo">NOVA<span>STUDIO</span></div>
+<div class="links"><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<a class="btn" href="#contact">Start a project</a>
+</div></nav>
+
+<header class="hero">
+<span class="badge">Digital agency · Web design & development</span>
+<h1>We build websites that <span class="g">grow your business</span></h1>
+<p>Fast, responsive landing pages and business websites designed to turn visitors into customers — on every phone, tablet and desktop.</p>
+<div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn ghost" href="#work">See our work</a></div>
+<div class="stats">
+<div class="stat"><b>120+</b><span>Projects delivered</span></div>
+<div class="stat"><b>98%</b><span>Happy clients</span></div>
+<div class="stat"><b>24h</b><span>First reply</span></div>
+<div class="stat"><b>5.0</b><span>Average rating</span></div>
+</div>
+</header>
+
+<section id="services">
+<h2>What we do</h2>
+<p class="lead">Everything your business needs to look professional online, in one place.</p>
+<div class="grid">
+<div class="card"><div class="ic">&#9998;</div><h3>Landing pages</h3><p>High-converting one-page websites for products, services and campaigns.</p></div>
+<div class="card"><div class="ic">&#9874;</div><h3>Bug fixes</h3><p>Layout, spacing and mobile-responsiveness fixes for existing websites.</p></div>
+<div class="card"><div class="ic">&#9733;</div><h3>Portfolio sites</h3><p>Clean personal and business portfolio pages that show your work beautifully.</p></div>
+<div class="card"><div class="ic">&#8646;</div><h3>Responsive redesign</h3><p>Make your current site look perfect on phones, tablets and desktops.</p></div>
+</div>
+</section>
+
+<section id="work" class="work">
+<h2>Recent work</h2>
+<p class="lead">A few practice projects that show our style.</p>
+<div class="grid">
+<div class="card"><div class="thumb t1">Green Leaf Café</div><div class="txt"><h3>Café landing page</h3><p>Menu, gallery and opening hours with a warm, mobile-first design.</p></div></div>
+<div class="card"><div class="thumb t2">Sweet Crumb Bakery</div><div class="txt"><h3>Bakery website</h3><p>Daily specials and online menu with fast loading on slow connections.</p></div></div>
+<div class="card"><div class="thumb t3">FitLife Gym</div><div class="txt"><h3>Gym landing page</h3><p>Class schedule and membership plans with a bold, energetic layout.</p></div></div>
+</div>
+</section>
+
+<section id="pricing" class="price">
+<h2>Simple pricing</h2>
+<p class="lead">Fixed prices, no surprises. Every plan includes mobile, tablet and desktop checking.</p>
+<div class="grid">
+<div class="card"><h3>Starter</h3><div class="amt">$49</div><ul><li>1 landing page</li><li>Up to 4 sections</li><li>Responsive design</li><li>3-day delivery</li></ul><a class="btn ghost" href="#contact">Choose Starter</a></div>
+<div class="card hot"><h3>Business</h3><div class="amt">$99</div><ul><li>1 landing page</li><li>Up to 7 sections</li><li>Contact form design</li><li>Basic SEO title & meta</li><li>4-day delivery</li></ul><a class="btn" href="#contact">Choose Business</a></div>
+<div class="card"><h3>Premium</h3><div class="amt">$179</div><ul><li>Up to 3 pages</li><li>Custom animations</li><li>Gallery & pricing sections</li><li>Priority support</li><li>5-day delivery</li></ul><a class="btn ghost" href="#contact">Choose Premium</a></div>
+</div>
+</section>
+
+<section id="faq" class="faq">
+<h2>Questions</h2>
+<p class="lead">Quick answers before you start.</p>
+<details><summary>How fast can you deliver?</summary><p>Most landing pages are ready in 3–5 days. Small fixes are usually done within 24 hours.</p></details>
+<details><summary>Do you work on my live website?</summary><p>No. We work on a copy of your files and send you the finished files, so your live site stays safe.</p></details>
+<details><summary>What do you need from me?</summary><p>Your text, logo and photos if you have them — or a link to a site you like. We confirm the exact scope before starting.</p></details>
+<details><summary>Is the design responsive?</summary><p>Yes. Every page is checked on mobile, tablet and desktop before delivery.</p></details>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Ready to start?</h2>
+<p>Tell us about your project and we will reply within 24 hours with a clear plan and fixed price.</p>
+<a class="btn" href="#contact" onclick="alert('Demo only — this button does not send anything.');return false;">Send a message</a>
+</div>
+</section>
+
+<footer>Practice concept — not client work. Nova Studio is a fictional agency demo built with HTML, CSS and JavaScript by Sajid Mahmud. <a href="../">More demos</a></footer>
+</body>
+</html>

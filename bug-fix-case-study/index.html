@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML/CSS Bug Fix Case Study — Practice Demo</title>
+<meta name="description" content="Practice-concept case study: three common HTML/CSS layout bugs shown before and after the fix, with a drag slider.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#0b1220;color:#e8eef7;line-height:1.6}
+header{padding:56px 20px 30px;text-align:center}
+h1{font-size:clamp(28px,5vw,44px);letter-spacing:.5px}
+h1 span{color:#22c55e}
+.sub{color:#9fb2cc;max-width:640px;margin:12px auto 0}
+.wrap{max-width:980px;margin:0 auto;padding:10px 20px 60px}
+.case{background:#121c30;border:1px solid #22314f;border-radius:16px;padding:26px;margin:26px 0}
+.case h2{font-size:22px;margin-bottom:6px}
+.case p{color:#9fb2cc;font-size:15px}
+.tag{display:inline-block;background:#14532d;color:#86efac;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:10px;letter-spacing:.5px}
+.ba{position:relative;margin-top:18px;border-radius:12px;overflow:hidden;border:1px solid #2b3c5e;background:#fff;color:#14213a;min-height:230px}
+.layer{position:absolute;inset:0;padding:18px}
+.after{clip-path:inset(0 0 0 50%)}
+.handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#22c55e;z-index:5}
+.knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#22c55e;color:#06270f;display:flex;align-items:center;justify-content:center;font-weight:900;z-index:6;cursor:ew-resize;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:7}
+.lbl{position:absolute;top:10px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:6px;z-index:4;color:#fff}
+.lb{left:10px;background:#dc2626}.la{right:10px;background:#16a34a}
+/* demo content: broken vs fixed nav */
+.nav{display:flex;gap:16px;align-items:center;background:#0f3d24;color:#fff;padding:10px 14px;border-radius:8px;font-size:14px}
+.nav b{margin-right:auto}
+.broken .nav{flex-wrap:nowrap;overflow:visible}
+.broken .nav a{white-space:nowrap}
+.fixed .nav{flex-wrap:wrap}
+.hero{padding:22px 6px}
+.broken .hero h3{font-size:26px;margin:34px 0 2px}
+.broken .hero p{margin-top:38px;color:#5b6b82}
+.fixed .hero h3{font-size:26px;margin:6px 0 8px}
+.fixed .hero p{margin-top:0;color:#5b6b82}
+.cards{display:flex;gap:12px;margin-top:14px}
+.card{flex:1;background:#f3f6fb;border:1px solid #dbe4f0;border-radius:10px;padding:14px;font-size:13px}
+.broken .cards{align-items:flex-start}
+.broken .card:nth-child(2){margin-top:26px}
+.broken .card:nth-child(3){margin-top:10px}
+.fixed .cards{align-items:stretch}
+.code{background:#0a0f1c;border:1px solid #22314f;border-radius:10px;padding:14px 16px;margin-top:16px;font-family:Consolas,monospace;font-size:13px;color:#a5d6a7;overflow-x:auto;white-space:pre}
+.fix{margin-top:14px;font-size:15px}
+.fix b{color:#86efac}
+footer{text-align:center;color:#7d90ad;padding:26px 20px 44px;font-size:14px}
+footer a{color:#86efac}
+@media(max-width:560px){.cards{flex-direction:column}.broken .card:nth-child(2),.broken .card:nth-child(3){margin-top:0}.broken .card:nth-child(2){margin-left:26px}}
+</style>
+</head>
+<body>
+<header>
+<h1>HTML/CSS Bug Fix <span>Case Study</span></h1>
+<p class="sub">Three common layout bugs, shown before and after the fix. Drag the green slider on each case to compare.</p>
+</header>
+<div class="wrap">
+
+<section class="case">
+<span class="tag">CASE 1 · MOBILE NAV OVERFLOW</span>
+<h2>Menu links spill off the phone screen</h2>
+<p>On mobile the nav links overflow the header, so "Order Online" is cut off and the page scrolls sideways.</p>
+<div class="ba">
+  <div class="layer broken"><nav class="nav"><b>Green Leaf Café</b><a>Home</a><a>Menu</a><a>Gallery</a><a>About</a><a>Contact</a><a>Order Online</a></nav><div class="hero"><h3>Fresh food, every day</h3><p>Breakfast, lunch and coffee — served warm.</p></div></div>
+  <div class="layer after fixed"><nav class="nav"><b>Green Leaf Café</b><a>Home</a><a>Menu</a><a>Gallery</a><a>About</a><a>Contact</a><a>Order Online</a></nav><div class="hero"><h3>Fresh food, every day</h3><p>Breakfast, lunch and coffee — served warm.</p></div></div>
+  <span class="lbl lb">BEFORE</span><span class="lbl la">AFTER</span><div class="handle"></div><div class="knob">&#8596;</div>
+  <input type="range" min="0" max="100" value="50" aria-label="Before after slider">
+</div>
+<div class="code">/* before: links forced onto one line */
+.nav { display:flex; flex-wrap:nowrap; }
+
+/* after: links wrap neatly on small screens */
+.nav { display:flex; flex-wrap:wrap; gap:16px; }</div>
+<p class="fix"><b>The fix:</b> let the nav wrap instead of forcing one line, and add a gap so links keep clear spacing on every screen size.</p>
+</section>
+
+<section class="case">
+<span class="tag">CASE 2 · HERO SPACING</span>
+<h2>Uneven gaps make the hero look broken</h2>
+<p>Random margins push the headline down and leave a big empty gap above the button text.</p>
+<div class="ba">
+  <div class="layer broken"><div class="hero"><h3>Fresh food, every day</h3><p>Breakfast, lunch and coffee — served warm.</p></div></div>
+  <div class="layer after fixed"><div class="hero"><h3>Fresh food, every day</h3><p>Breakfast, lunch and coffee — served warm.</p></div></div>
+  <span class="lbl lb">BEFORE</span><span class="lbl la">AFTER</span><div class="handle"></div><div class="knob">&#8596;</div>
+  <input type="range" min="0" max="100" value="50" aria-label="Before after slider">
+</div>
+<div class="code">/* before: random margins */
+.hero h3 { margin:34px 0 2px; }
+.hero p  { margin-top:38px; }
+
+/* after: one clean spacing rhythm */
+.hero h3 { margin:6px 0 8px; }
+.hero p  { margin-top:0; }</div>
+<p class="fix"><b>The fix:</b> replace random margins with one consistent spacing rhythm, so the headline, text and button sit together as one block.</p>
+</section>
+
+<section class="case">
+<span class="tag">CASE 3 · CARD ALIGNMENT</span>
+<h2>Cards sit at different heights</h2>
+<p>Each card starts at a different height, so the row looks messy and unfinished.</p>
+<div class="ba">
+  <div class="layer broken"><div class="cards"><div class="card"><b>Breakfast</b><br>Eggs, toast, fresh salad and tea.</div><div class="card"><b>Lunch</b><br>Grilled chicken, fresh bread, sauce.</div><div class="card"><b>Coffee</b><br>Espresso, cappuccino and cold brew.</div></div></div>
+  <div class="layer after fixed"><div class="cards"><div class="card"><b>Breakfast</b><br>Eggs, toast, fresh salad and tea.</div><div class="card"><b>Lunch</b><br>Grilled chicken, fresh bread, sauce.</div><div class="card"><b>Coffee</b><br>Espresso, cappuccino and cold brew.</div></div></div>
+  <span class="lbl lb">BEFORE</span><span class="lbl la">AFTER</span><div class="handle"></div><div class="knob">&#8596;</div>
+  <input type="range" min="0" max="100" value="50" aria-label="Before after slider">
+</div>
+<div class="code">/* before: each card pushed by its own margin */
+.card:nth-child(2) { margin-top:26px; }
+.card:nth-child(3) { margin-top:10px; }
+
+/* after: one aligned row, equal heights */
+.cards { display:flex; align-items:stretch; gap:12px; }</div>
+<p class="fix"><b>The fix:</b> remove the per-card margins and let flexbox stretch every card to the same height in one clean row.</p>
+</section>
+
+</div>
+<footer>Practice concept — not client work. Built with HTML, CSS and JavaScript by Sajid Mahmud. <a href="../">More demos</a></footer>
+<script>
+document.querySelectorAll('.ba').forEach(function(ba){
+  var range=ba.querySelector('input[type=range]'), after=ba.querySelector('.after'),
+      handle=ba.querySelector('.handle'), knob=ba.querySelector('.knob');
+  function set(v){ after.style.clipPath='inset(0 0 0 '+v+'%)'; handle.style.left=v+'%'; knob.style.left=v+'%'; }
+  range.addEventListener('input',function(){ set(range.value); });
+  set(50);
+});
+</script>
+</body>
+</html>

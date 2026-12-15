@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-140 live demos (updated 2026-12-15). Screenshots for every demo are in the screenshots/ folder.
+142 live demos (updated 2026-12-15). Screenshots for every demo are in the screenshots/ folder.
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -53,6 +53,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ | <img src="screenshots/recipe-desktop.png" width="240" alt="Recipe Page screenshot"> |
 
 | Resume / CV Page | Rahim Uddin (fictional) — education, skills, experience and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ | <img src="screenshots/resume-desktop.png" width="240" alt="Resume / CV Page screenshot"> |
+| Bug Fix Case Study | Three HTML/CSS bugs shown before/after with a drag slider | https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/ | <img src="screenshots/bug-fix-case-study-desktop.png" width="240" alt="Bug Fix Case Study screenshot"> |
 | Business Card Page | Rahim Uddin (fictional) — name, role, contact buttons and social links | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ | <img src="screenshots/business-card-desktop.png" width="240" alt="Business Card Page screenshot"> |
 | Link-in-Bio Page | Nusrat Jahan (fictional) — profile, bio and 5 link buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ | <img src="screenshots/link-in-bio-desktop.png" width="240" alt="Link-in-Bio Page screenshot"> |
 | Pricing Page | CloudBox (fictional) — 3 pricing cards, feature lists and CTA buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ | <img src="screenshots/pricing-desktop.png" width="240" alt="Pricing Page screenshot"> |
@@ -142,6 +143,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Toast Notification | Demo Toast Notification — a small message that appears and fades | https://sajidmahmud24k-ai.github.io/portfolio-demos/toast-notification/ | <img src="screenshots/toast-notification-desktop.png" width="240" alt="Toast Notification screenshot"> |
 | Tooltip | Demo Tooltip — hover tooltips on buttons with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/tooltip/ | <img src="screenshots/tooltip-desktop.png" width="240" alt="Tooltip screenshot"> |
 | Hover Card | Demo Hover Card — cards that lift and shadow on hover | https://sajidmahmud24k-ai.github.io/portfolio-demos/hover-card/ | <img src="screenshots/hover-card-desktop.png" width="240" alt="Hover Card screenshot"> |
+| Agency Landing Page | Nova Studio — digital agency hero, services, work, pricing and FAQ | https://sajidmahmud24k-ai.github.io/portfolio-demos/agency-landing/ | <img src="screenshots/agency-landing-desktop.png" width="240" alt="Agency Landing Page screenshot"> |
 | Animated Button | Demo Animated Button — buttons with hover animations, CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/animated-button/ | <img src="screenshots/animated-button-desktop.png" width="240" alt="Animated Button screenshot"> |
 | Gradient Hero | Demo Gradient Hero — a hero section with a CSS gradient background | https://sajidmahmud24k-ai.github.io/portfolio-demos/gradient-hero/ | <img src="screenshots/gradient-hero-desktop.png" width="240" alt="Gradient Hero screenshot"> |
 | Glassmorphism Card | Demo Glassmorphism Card — frosted-glass cards with CSS only | https://sajidmahmud24k-ai.github.io/portfolio-demos/glassmorphism-card/ | <img src="screenshots/glassmorphism-card-desktop.png" width="240" alt="Glassmorphism Card screenshot"> |
