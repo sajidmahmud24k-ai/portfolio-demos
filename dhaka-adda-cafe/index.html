@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>Dhaka Adda Café — Practice Landing Page Demo</title>
+  <meta name="description" content="Practice concept landing page for a small Dhaka café. Not client work. Built with HTML, CSS and JavaScript by Sajid Mahmud." />
+  <script type="module" crossorigin src="./assets/index-BohaxjHf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CSAyA9cm.css">
+</head>
+<body class="bg-base-100 text-base-content">
+  <div class="bg-warning text-warning-content text-center text-sm font-semibold px-4 py-2">
+    Practice concept — not client work · এটি প্র্যাকটিস ডেমো, কোনো ক্লায়েন্টের কাজ নয়
+  </div>
+
+  <header class="navbar bg-base-200 shadow sticky top-0 z-10">
+    <div class="flex-1">
+      <a class="btn btn-ghost text-xl font-bold" href="#top">
+        <i data-lucide="coffee" class="w-5 h-5"></i> Dhaka Adda Café
+      </a>
+    </div>
+    <nav class="flex-none gap-1 hidden sm:flex" aria-label="Main">
+      <a class="btn btn-ghost btn-sm" href="#menu">মেনু</a>
+      <a class="btn btn-ghost btn-sm" href="#gallery">গ্যালারি</a>
+      <a class="btn btn-ghost btn-sm" href="#visit">ঠিকানা</a>
+      <a class="btn btn-primary btn-sm" href="#contact">যোগাযোগ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm sm:hidden" href="#contact">যোগাযোগ</a>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero py-16 md:py-24 bg-gradient-to-br from-amber-100 via-orange-50 to-base-100">
+      <div class="hero-content text-center">
+        <div class="max-w-2xl">
+          <p class="badge badge-primary badge-outline mb-4">ঢাকার ছোট ক্যাফে · ডেমো পেজ</p>
+          <h1 id="heroTitle" class="hero-title text-4xl md:text-6xl font-bold">আড্ডা, কফি আর<br />ঘরোয়া স্বাদ</h1>
+          <p class="py-5 text-base md:text-lg animate__animated animate__fadeInUp">
+            বন্ধুদের সাথে আড্ডা, পড়াশোনা বা ছোট মিটিং — সবার জন্য শান্ত জায়গা।
+            তাজা কফি, স্যান্ডউইচ আর কেক প্রতিদিন।
+          </p>
+          <div class="flex flex-wrap justify-center gap-3">
+            <a class="btn btn-primary" href="#menu"><i data-lucide="utensils-crossed" class="w-4 h-4"></i> মেনু দেখুন</a>
+            <a class="btn btn-outline" href="#contact"><i data-lucide="phone" class="w-4 h-4"></i> টেবিল বুক করুন</a>
+          </div>
+          <p class="mt-5 text-sm opacity-70">সব দাম ও তথ্য ডেমোর জন্য — আসল দোকানের নয়।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-3 gap-6" aria-label="Highlights">
+      <div class="card bg-base-200 shadow" data-aos="fade-up">
+        <div class="card-body">
+          <i data-lucide="coffee" class="w-8 h-8 text-primary"></i>
+          <h2 class="card-title">তাজা কফি</h2>
+          <p>এসপ্রেসো, ক্যাপুচিনো আর ঠান্ডা কফি — অর্ডারের পর বানানো হয়।</p>
+        </div>
+      </div>
+      <div class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-body">
+          <i data-lucide="clock" class="w-8 h-8 text-secondary"></i>
+          <h2 class="card-title">প্রতিদিন খোলা</h2>
+          <p>সকাল ৯টা থেকে রাত ১০টা পর্যন্ত (ডেমো সময়)।</p>
+        </div>
+      </div>
+      <div class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="200">
+        <div class="card-body">
+          <i data-lucide="map-pin" class="w-8 h-8 text-accent"></i>
+          <h2 class="card-title">ঢাকায় সহজ ঠিকানা</h2>
+          <p>ডেমো ঠিকানা: ধানমন্ডি এলাকা, ঢাকা। আসল ঠিকানা পরে বসবে।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold text-center mb-2" data-aos="fade-up">মেনু হাইলাইটস</h2>
+      <p class="text-center opacity-70 mb-8">ডেমো দাম — আসল মেনু পরে বদলে নেওয়া যাবে</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="card bg-base-200 shadow" data-aos="fade-up">
+          <div class="card-body">
+            <i data-lucide="coffee" class="w-7 h-7 text-primary"></i>
+            <h3 class="card-title">ক্যাপুচিনো</h3>
+            <p>দুধের ফেনা আর দারুচিনি ছিটা।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-primary badge-lg">৳১৮০</span>
+              <a class="btn btn-sm btn-primary" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+        <article class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-body">
+            <i data-lucide="cup-soda" class="w-7 h-7 text-secondary"></i>
+            <h3 class="card-title">আইসড লাতে</h3>
+            <p>ঠান্ডা দুধ আর এসপ্রেসো, গরম দিনের জন্য।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-secondary badge-lg">৳২২০</span>
+              <a class="btn btn-sm btn-secondary" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+        <article class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-body">
+            <i data-lucide="sandwich" class="w-7 h-7 text-accent"></i>
+            <h3 class="card-title">চিকেন স্যান্ডউইচ</h3>
+            <p>গ্রিল করা চিকেন, সালাদ আর ঘরোয়া সস।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-accent badge-lg">৳২৫০</span>
+              <a class="btn btn-sm btn-accent" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+        <article class="card bg-base-200 shadow" data-aos="fade-up">
+          <div class="card-body">
+            <i data-lucide="croissant" class="w-7 h-7 text-primary"></i>
+            <h3 class="card-title">ক্রসাঁ</h3>
+            <p>মাখন দেওয়া নরম ক্রসাঁ, চায়ের সাথে ভালো।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-primary badge-lg">৳১২০</span>
+              <a class="btn btn-sm btn-primary" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+        <article class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="50">
+          <div class="card-body">
+            <i data-lucide="cake-slice" class="w-7 h-7 text-secondary"></i>
+            <h3 class="card-title">চকলেট কেক</h3>
+            <p>প্রতিদিনের তাজা কেকের স্লাইস।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-secondary badge-lg">৳১৬০</span>
+              <a class="btn btn-sm btn-secondary" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+        <article class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-body">
+            <i data-lucide="ice-cream-cone" class="w-7 h-7 text-accent"></i>
+            <h3 class="card-title">আইসক্রিম কাপ</h3>
+            <p>ভ্যানিলা বা চকলেট — বাচ্চাদের পছন্দ।</p>
+            <div class="card-actions justify-between items-center">
+              <span class="badge badge-accent badge-lg">৳১৪০</span>
+              <a class="btn btn-sm btn-accent" href="#contact">অর্ডার</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="max-w-6xl mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold text-center mb-2" data-aos="fade-up">গ্যালারি</h2>
+      <p class="text-center opacity-70 mb-8">ডেমো ছবি — কোনো আসল ক্যাফের ছবি নয়</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="rounded-box overflow-hidden shadow" data-aos="zoom-in">
+          <img src="./cafe-interior.jpg" alt="ক্যাফের ভেতরের ডেমো ছবি — কাঠের টেবিল, চেয়ার আর জানালা" class="w-full h-56 object-cover" loading="lazy" />
+          <figcaption class="bg-base-200 px-4 py-2 text-sm">ক্যাফের ভেতর — ডেমো ছবি</figcaption>
+        </figure>
+        <figure class="rounded-box overflow-hidden shadow" data-aos="zoom-in" data-aos-delay="50">
+          <img src="./cafe-coffee.jpg" alt="তাজা কফির ডেমো ছবি — লাতে আর্টসহ কফির কাপ" class="w-full h-56 object-cover" loading="lazy" />
+          <figcaption class="bg-base-200 px-4 py-2 text-sm">তাজা কফি — ডেমো ছবি</figcaption>
+        </figure>
+        <figure class="rounded-box overflow-hidden shadow" data-aos="zoom-in" data-aos-delay="100">
+          <img src="./cafe-food.jpg" alt="কেক ও বার্গারের ডেমো ছবি" class="w-full h-56 object-cover" loading="lazy" />
+          <figcaption class="bg-base-200 px-4 py-2 text-sm">কেক ও বার্গার — ডেমো ছবি</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Visit -->
+    <section id="visit" class="max-w-6xl mx-auto px-4 py-12 grid md:grid-cols-2 gap-6">
+      <div class="card bg-base-200 shadow" data-aos="fade-up">
+        <div class="card-body">
+          <h2 class="card-title"><i data-lucide="clock" class="w-5 h-5"></i> খোলার সময় (ডেমো)</h2>
+          <ul class="space-y-1">
+            <li>শনি – বৃহস্পতি: সকাল ৯টা – রাত ১০টা</li>
+            <li>শুক্রবার: দুপুর ২টা – রাত ১০টা</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card bg-base-200 shadow" data-aos="fade-up" data-aos-delay="100">
+        <div class="card-body">
+          <h2 class="card-title"><i data-lucide="map-pin" class="w-5 h-5"></i> ঠিকানা (ডেমো)</h2>
+          <p>ধানমন্ডি এলাকা, ঢাকা, বাংলাদেশ</p>
+          <p class="text-sm opacity-70">আসল দোকানের ঠিকানা ও ফোন নম্বর পরে বসানো যাবে।</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="max-w-3xl mx-auto px-4 py-12">
+      <h2 class="text-3xl font-bold text-center mb-2">যোগাযোগ করুন</h2>
+      <p class="text-center opacity-70 mb-8">টেবিল বুক বা যেকোনো প্রশ্নের জন্য মেসেজ পাঠান</p>
+      <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="card bg-base-200 shadow">
+        <div class="card-body gap-4">
+          <input type="hidden" name="access_key" value="d858b880-9d4f-475b-89b0-06640f63eaab" />
+          <input type="hidden" name="subject" value="New message from Dhaka Adda Café demo" />
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
+          <label class="form-control block w-full">
+            <span class="label-text font-semibold mb-1">আপনার নাম</span>
+            <input type="text" name="name" required autocomplete="name" class="input input-bordered w-full text-base" placeholder="নাম লিখুন" />
+          </label>
+          <label class="form-control block w-full">
+            <span class="label-text font-semibold mb-1">আপনার ইমেইল</span>
+            <input type="email" name="email" required autocomplete="email" class="input input-bordered w-full text-base" placeholder="email@example.com" />
+          </label>
+          <label class="form-control block w-full">
+            <span class="label-text font-semibold mb-1">মেসেজ</span>
+            <textarea name="message" required class="textarea textarea-bordered w-full text-base" rows="4" placeholder="আপনার মেসেজ লিখুন"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary w-full sm:w-auto">মেসেজ পাঠান</button>
+          <p class="text-xs opacity-60">ফর্মটি Web3Forms দিয়ে যুক্ত — মেসেজ ইমেইলে পৌঁছাবে।</p>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-base-200 p-8 flex flex-col items-center text-center gap-2">
+    <p class="font-bold">Dhaka Adda Café — Practice Demo</p>
+    <p>Practice concept — not client work · Sajid Mahmud-এর প্র্যাকটিস ডেমো</p>
+    <p class="text-sm opacity-60">HTML, CSS ও JavaScript দিয়ে তৈরি · Mobile responsive</p>
+  </footer>
+
+</body>
+</html>

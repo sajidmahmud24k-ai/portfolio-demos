@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-139 live demos (updated 2026-12-12). Screenshots for every demo are in the screenshots/ folder.
+140 live demos (updated 2026-12-15). Screenshots for every demo are in the screenshots/ folder.
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -84,6 +84,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Gift Shop Landing Page | Upahar Gift Shop (fictional) — product grid, categories and WhatsApp button (demo button) | https://sajidmahmud24k-ai.github.io/portfolio-demos/gift-shop/ | <img src="screenshots/gift-shop-desktop.png" width="240" alt="Gift Shop Landing Page screenshot"> |
 | Sports Club Landing Page | Dhaka Stars Sports Club (fictional) — teams, schedule and membership form (design only) | https://sajidmahmud24k-ai.github.io/portfolio-demos/sports-club/ | <img src="screenshots/sports-club-desktop.png" width="240" alt="Sports Club Landing Page screenshot"> |
 | Music Band Landing Page | Sur Band (fictional) — band photo placeholder, songs list, events and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/music-band/ | <img src="screenshots/music-band-desktop.png" width="240" alt="Music Band Landing Page screenshot"> |
+| Dhaka Adda Café Landing Page | Dhaka Adda Café — menu, gallery, opening hours and visit info | https://sajidmahmud24k-ai.github.io/portfolio-demos/dhaka-adda-cafe/ | <img src="screenshots/dhaka-adda-cafe-desktop.png" width="240" alt="Dhaka Adda Café Landing Page screenshot"> |
 | Dance Academy Landing Page | Nritya Academy — classes, fees, schedule and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/dance-academy/ | <img src="screenshots/dance-academy-desktop.png" width="240" alt="Dance Academy Landing Page screenshot"> |
 | Driving School Landing Page | Safe Drive Driving School — courses, fees and contact form | https://sajidmahmud24k-ai.github.io/portfolio-demos/driving-school/ | <img src="screenshots/driving-school-desktop.png" width="240" alt="Driving School Landing Page screenshot"> |
 | Computer Training Centre Landing Page | TechSkill Computer Training Centre — courses, fees and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/computer-training/ | <img src="screenshots/computer-training-desktop.png" width="240" alt="Computer Training Centre Landing Page screenshot"> |
