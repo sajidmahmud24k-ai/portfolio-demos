@@ -10,6 +10,7 @@ Practice concepts, not client work. These are small front-end pages I built to l
 
 | Demo | What it is | Live link | Screenshot |
 |---|---|---|---|
+| Bug Fix Case Study | Three HTML/CSS bugs shown before/after with a drag slider | https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/ | <img src="screenshots/bug-fix-case-study-desktop.png" width="240" alt="Bug Fix Case Study screenshot"> |
 | Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ | <img src="screenshots/food-shop-desktop.png" width="240" alt="Food Shop Website screenshot"> |
 | Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ | <img src="screenshots/fresh-food-desktop.png" width="240" alt="Fresh Food Shop Website screenshot"> |
 | Personal Portfolio Page | My own portfolio page — about, skills, projects, services | https://sajidmahmud24k-ai.github.io/portfolio-demos/portfolio/ | <img src="screenshots/portfolio-desktop.png" width="240" alt="Personal Portfolio Page screenshot"> |
@@ -53,7 +54,6 @@ Practice concepts, not client work. These are small front-end pages I built to l
 | Recipe Page | Rannaghar Recipe — ingredients, steps and cooking time | https://sajidmahmud24k-ai.github.io/portfolio-demos/recipe/ | <img src="screenshots/recipe-desktop.png" width="240" alt="Recipe Page screenshot"> |
 
 | Resume / CV Page | Rahim Uddin (fictional) — education, skills, experience and contact | https://sajidmahmud24k-ai.github.io/portfolio-demos/resume/ | <img src="screenshots/resume-desktop.png" width="240" alt="Resume / CV Page screenshot"> |
-| Bug Fix Case Study | Three HTML/CSS bugs shown before/after with a drag slider | https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/ | <img src="screenshots/bug-fix-case-study-desktop.png" width="240" alt="Bug Fix Case Study screenshot"> |
 | Business Card Page | Rahim Uddin (fictional) — name, role, contact buttons and social links | https://sajidmahmud24k-ai.github.io/portfolio-demos/business-card/ | <img src="screenshots/business-card-desktop.png" width="240" alt="Business Card Page screenshot"> |
 | Link-in-Bio Page | Nusrat Jahan (fictional) — profile, bio and 5 link buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/link-in-bio/ | <img src="screenshots/link-in-bio-desktop.png" width="240" alt="Link-in-Bio Page screenshot"> |
 | Pricing Page | CloudBox (fictional) — 3 pricing cards, feature lists and CTA buttons | https://sajidmahmud24k-ai.github.io/portfolio-demos/pricing/ | <img src="screenshots/pricing-desktop.png" width="240" alt="Pricing Page screenshot"> |
@@ -234,9 +234,9 @@ Building these demos taught me clean page layout, mobile-first responsive design
 
 ## Find me
 
-- Fiverr: https://www.fiverr.com/sajidmahmud24k
-- Contra: https://contra.com/sajid_mahmoud_tm3mitts/work
-- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-148ba0454
+- Fiverr: https://www.fiverr.com/sajidmahmud24k · [Upwork](https://www.upwork.com/freelancers/~01a0d54e0bc93b68f7)
+- Contra: https://contra.com/sajidmahmud/work
+- LinkedIn: https://www.linkedin.com/in/sajid-mahmud-frontend
 - GitHub: https://github.com/sajidmahmud24k-ai
 
 - **Event Ticket:** check the ticket tiers and price list — buy buttons are design only, no payment is taken.
