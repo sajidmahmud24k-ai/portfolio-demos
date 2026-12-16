@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- sajid-polish-v2 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Your Wishlist — Demo Wishlist Page</title>
@@ -89,7 +90,7 @@
 <body>
 <header>
   <h1>Demo Wishlist</h1>
-  <button class="menu-toggle">Menu</button>
+  <button class="menu-toggle" type="button">Menu</button>
   <nav>
 <a href="#wishlist">Wishlist</a>
 <a href="#contact">Contact</a>
@@ -139,7 +140,7 @@
     items.forEach(function(it, i) {
       var d = document.createElement('div');
       d.className = 'card';
-      d.innerHTML = '<h4>' + it.name + '</h4><p class="cat">' + it.cat + '</p><p class="price">' + it.price + '</p><button onclick="removeWish(' + i + ')" style="margin-top:10px;padding:8px 16px;background:#be185d;color:#fff;border:none;border-radius:8px;cursor:pointer;">Remove</button>';
+      d.innerHTML = '<h4>' + it.name + '</h4><p class="cat">' + it.cat + '</p><p class="price">' + it.price + '</p><button onclick="removeWish(' + i + ')" style="margin-top:10px;padding:8px 16px;background:#be185d;color:#fff;border:none;border-radius:8px;cursor:pointer;" type="button">Remove</button>';
       g.appendChild(d);
     });
     try { localStorage.setItem('demo-wishlist', JSON.stringify(items)); } catch (e) {}
