@@ -2,7 +2,7 @@
 
 Real screenshots of the practice-concept demos in this repo. Every demo is a practice concept — not client work.
 
-## Covered so far — 138 of 138 demos
+## Covered — 142 of 142 demos
 
 | Demo | Files |
 |---|---|
@@ -10,17 +10,20 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | accordion-faq | accordion-faq-desktop.png |
 | accounting-firm | accounting-firm-desktop.png |
 | age-verification | age-verification-desktop.png |
+| agency-landing | agency-landing-desktop.png |
 | animated-button | animated-button-desktop.png |
 | app-landing | app-landing-desktop.png |
 | architecture | architecture-desktop.png |
 | back-to-top | back-to-top-desktop.png |
 | bakery | bakery-desktop.png |
 | barber | barber-desktop.png |
-| before-after-fix | before-after-broken-mobile.png, before-after-fixed-desktop.png, before-after-fixed-mobile.png, before-after-side-by-side-mobile.png |
+| before-after-fix | before-after-fix-desktop.png |
 | blog | blog-desktop.png |
 | blog-post | blog-post-desktop.png |
+| bmi-calculator | bmi-calculator-desktop.png |
 | bold-portfolio | bold-portfolio-desktop.png |
 | book-shop | book-shop-desktop.png |
+| bug-fix-case-study | bug-fix-case-study-desktop.png |
 | business-card | business-card-desktop.png |
 | car-rental | car-rental-desktop.png |
 | cart | cart-desktop.png |
@@ -30,7 +33,7 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | cleaning-service | cleaning-service-desktop.png |
 | clinic | clinic-desktop.png |
 | coffee | coffee-desktop.png |
-| coming-soon | coming-soon-desktop.png, coming-soon-mobile.png |
+| coming-soon | coming-soon-desktop.png |
 | computer-training | computer-training-desktop.png |
 | consultancy | consultancy-desktop.png |
 | contact | contact-desktop.png |
@@ -43,7 +46,9 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | dark-light-toggle | dark-light-toggle-desktop.png |
 | dark-portfolio | dark-portfolio-desktop.png |
 | data-entry-service | data-entry-service-desktop.png |
+| dhaka-adda-cafe | dhaka-adda-cafe-desktop.png |
 | digital-marketing | digital-marketing-desktop.png |
+| dist | dist-desktop.png |
 | driving-school | driving-school-desktop.png |
 | eid-greeting | eid-greeting-desktop.png |
 | electrician-service | electrician-service-desktop.png |
@@ -57,10 +62,8 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | fashion-boutique | fashion-boutique-desktop.png |
 | flower-shop | flower-shop-desktop.png |
 | food-delivery | food-delivery-desktop.png |
-| food-shop (Modhumoti food shop) | food-shop-desktop.png, food-shop-mobile.png |
 | form-validation | form-validation-desktop.png |
 | freelancer-v2 | freelancer-v2-desktop.png |
-| fresh-food (ProteinHub fresh food shop) | fresh-food-desktop.png, fresh-food-mobile.png |
 | gallery | gallery-desktop.png |
 | gift-shop | gift-shop-desktop.png |
 | glassmorphism-card | glassmorphism-card-desktop.png |
@@ -87,6 +90,7 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | moving-service | moving-service-desktop.png |
 | music-band | music-band-desktop.png |
 | neumorphism-card | neumorphism-card-desktop.png |
+| new-cafe-demo | new-cafe-demo-desktop.png |
 | new-year-2027 | new-year-2027-desktop.png |
 | news | news-desktop.png |
 | newsletter-signup | newsletter-signup-desktop.png |
@@ -99,7 +103,7 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | plant-nursery | plant-nursery-desktop.png |
 | plumbing-service | plumbing-service-desktop.png |
 | popup-modal | popup-modal-desktop.png |
-| portfolio | portfolio-desktop.png, portfolio-mobile.png |
+| portfolio | portfolio-desktop.png |
 | pricing | pricing-desktop.png |
 | print-friendly | print-friendly-desktop.png |
 | product-detail | product-detail-desktop.png |
@@ -108,7 +112,7 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | recipe | recipe-desktop.png |
 | responsive-grid | responsive-grid-desktop.png |
 | responsive-table | responsive-table-desktop.png |
-| restaurant | restaurant-desktop.png, restaurant-mobile.png |
+| restaurant | restaurant-desktop.png |
 | resume | resume-desktop.png |
 | saas | saas-desktop.png |
 | salon | salon-desktop.png |
@@ -145,10 +149,4 @@ Real screenshots of the practice-concept demos in this repo. Every demo is a pra
 | wishlist | wishlist-desktop.png |
 | yoga-studio | yoga-studio-desktop.png |
 
-Notes:
-- `before-after-side-by-side-mobile.png` is a side-by-side composite made from the broken and fixed mobile screenshots, not a single page capture.
-- The food-shop screenshots show the Modhumoti practice-concept demo, including the ISO badge that is part of that demo's design. It is a practice concept, not a real business site.
-
-## All 138 demos covered
-
-Every demo in this repo now has at least one real desktop screenshot in this folder. No screenshot here is a placeholder or a mock-up.
+Extra files: before-after mobile/composite shots and dola-fashion-desktop.png (Dola Fashion demo, separate repo).
