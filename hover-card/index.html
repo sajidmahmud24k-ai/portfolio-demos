@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- sajid-polish-v3 -->
 <!-- sajid-polish-v2 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -55,6 +56,12 @@
   .hover-card:hover { transform: translateY(-8px); box-shadow: 0 12px 24px rgba(0,0,0,0.18); }
 
 
+
+/* sajid-polish-v3: wave-3 responsive audit fix (360/768/1280) */
+html, body { overflow-x: hidden; }
+@media (max-width: 480px) {
+  button, a.btn, input, select, textarea { min-height: 44px; }
+}
 </style>
 <meta name="theme-color" content="#0a0a0a">
 <meta name="author" content="Sajid Mahmud">
