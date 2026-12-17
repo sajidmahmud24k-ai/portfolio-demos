@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- sajid-polish-v3 -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sajid Mahmud — Beginner Front-End Developer</title>
@@ -39,6 +40,12 @@
   .contact a.btn.alt{background:#fff;color:var(--accent);border:2px solid var(--accent)}
   footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 40px}
   @media (max-width:600px){header h1{font-size:26px}section{padding:20px}nav a{margin:0 7px;font-size:14px}}
+
+/* sajid-polish-v3: wave-3 responsive audit fix (360/768/1280) */
+html, body { overflow-x: hidden; }
+@media (max-width: 480px) {
+  button, a.btn, input, select, textarea { min-height: 44px; }
+}
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='36' font-weight='bold' fill='%23f5c542' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
 <meta name="theme-color" content="#0a0a0a">
