@@ -2,7 +2,7 @@
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-brightgreen)](https://sajidmahmud24k-ai.github.io/portfolio-demos/)
 
-142 live demos (updated 2026-12-15). Screenshots for every demo are in the screenshots/ folder.
+144 live demos (updated 2026-12-20). Screenshots for every demo are in the screenshots/ folder.
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
@@ -10,6 +10,8 @@ Practice concepts, not client work. These are small front-end pages I built to l
 
 | Demo | What it is | Live link | Screenshot |
 |---|---|---|---|
+| EMBERFALL — Game Announcement Site | Cinematic coming-soon game site — intro trailer with music, WebGL world tour, heroes, editions | https://sajidmahmud24k-ai.github.io/neonforge-game-portfolio/ | <img src="https://sajidmahmud24k-ai.github.io/neonforge-game-portfolio/assets/keyart.jpg" width="240" alt="EMBERFALL game site key art"> |
+| Dola Fashion | Tailoring website — home measurement booking, fabric browsing, outfit price builder | https://sajidmahmud24k-ai.github.io/dola-fashion-website/ | <img src="screenshots/dola-fashion-desktop.png" width="240" alt="Dola Fashion screenshot"> |
 | Bug Fix Case Study | Three HTML/CSS bugs shown before/after with a drag slider | https://sajidmahmud24k-ai.github.io/portfolio-demos/bug-fix-case-study/ | <img src="screenshots/bug-fix-case-study-desktop.png" width="240" alt="Bug Fix Case Study screenshot"> |
 | Food Shop Website | Multi-page frozen-food shop concept | https://sajidmahmud24k-ai.github.io/modhumotitriptirdhakur/ | <img src="screenshots/food-shop-desktop.png" width="240" alt="Food Shop Website screenshot"> |
 | Fresh Food Shop Website | Multi-page fresh-food shop concept | https://sajidmahmud24k-ai.github.io/proteinhub/ | <img src="screenshots/fresh-food-desktop.png" width="240" alt="Fresh Food Shop Website screenshot"> |
