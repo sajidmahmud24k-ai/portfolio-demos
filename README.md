@@ -6,6 +6,43 @@
 
 Practice concepts, not client work. These are small front-end pages I built to learn and to show my work. Nothing here is a real client project.
 
+## Find a demo by category
+
+Every demo folder in this repo, grouped. Folder names are the live URL endings
+(`https://sajidmahmud24k-ai.github.io/portfolio-demos/<folder>/`), so folders are
+never renamed. Full details and screenshots are in the table below.
+
+### Shops, food & local business landing pages (64)
+
+[bakery](bakery/) · [barber](barber/) · [book-shop](book-shop/) · [catering-service](catering-service/) · [clinic](clinic/) · [coffee](coffee/) · [computer-training](computer-training/) · [dance-academy](dance-academy/) · [dhaka-adda-cafe](dhaka-adda-cafe/) · [charity](charity/) · [cleaning-service](cleaning-service/) · [course](course/) · [interior-design](interior-design/) · [language-learning](language-learning/) · [moving-service](moving-service/) · [online-shop](online-shop/) · [pet-shop](pet-shop/) · [social-media-service](social-media-service/) · [sports-club](sports-club/) · [stationery](stationery/) · [translation-service](translation-service/) · [virtual-assistant](virtual-assistant/) · [driving-school](driving-school/) · [electrician-service](electrician-service/) · [electronics](electronics/) · [fashion-boutique](fashion-boutique/) · [flower-shop](flower-shop/) · [food-delivery](food-delivery/) · [gift-shop](gift-shop/) · [grocery](grocery/) · [gym](gym/) · [hotel](hotel/) · [juice-bar](juice-bar/) · [laundry-service](laundry-service/) · [mobile-repair](mobile-repair/) · [mosque-madrasa](mosque-madrasa/) · [ngo](ngo/) · [pharmacy](pharmacy/) · [photography-service](photography-service/) · [plant-nursery](plant-nursery/) · [plumbing-service](plumbing-service/) · [real-estate](real-estate/) · [restaurant](restaurant/) · [salon](salon/) · [school](school/) · [seo-service](seo-service/) · [services](services/) · [tailor](tailor/) · [tea-stall](tea-stall/) · [travel-agency](travel-agency/) · [tutoring](tutoring/) · [videography-service](videography-service/) · [yoga-studio](yoga-studio/) · [car-rental](car-rental/) · [accounting-firm](accounting-firm/) · [architecture](architecture/) · [consultancy](consultancy/) · [content-writing](content-writing/) · [cv-writing-service](cv-writing-service/) · [data-entry-service](data-entry-service/) · [digital-marketing](digital-marketing/) · [event-management](event-management/) · [law-firm](law-firm/) · [music-band](music-band/)
+
+### Portfolios & personal pages (12)
+
+[about](about/) · [bold-portfolio](bold-portfolio/) · [business-card](business-card/) · [dark-portfolio](dark-portfolio/) · [freelancer-v2](freelancer-v2/) · [light-portfolio](light-portfolio/) · [link-in-bio](link-in-bio/) · [minimal-portfolio](minimal-portfolio/) · [photography](photography/) · [portfolio](portfolio/) · [resume](resume/) · [student](student/)
+
+### Agency, app & product landing pages (4)
+
+[agency-landing](agency-landing/) · [app-landing](app-landing/) · [bootstrap-landing](bootstrap-landing/) · [saas](saas/)
+
+### Blog, news & content pages (4)
+
+[blog](blog/) · [blog-post](blog-post/) · [news](news/) · [recipe](recipe/)
+
+### Tools & calculators (2)
+
+[bmi-calculator](bmi-calculator/) · [countdown-timer](countdown-timer/)
+
+### UI components & interactions (32)
+
+[gradient-hero](gradient-hero/) · [print-friendly](print-friendly/) · [sort](sort/) · [accordion-faq](accordion-faq/) · [animated-button](animated-button/) · [back-to-top](back-to-top/) · [before-after-fix](before-after-fix/) · [bug-fix-case-study](bug-fix-case-study/) · [cookie-notice](cookie-notice/) · [dark-light-toggle](dark-light-toggle/) · [error-404](error-404/) · [faq](faq/) · [gallery](gallery/) · [glassmorphism-card](glassmorphism-card/) · [hover-card](hover-card/) · [image-slider](image-slider/) · [load-more](load-more/) · [mobile-menu](mobile-menu/) · [neumorphism-card](neumorphism-card/) · [popup-modal](popup-modal/) · [pricing](pricing/) · [responsive-grid](responsive-grid/) · [responsive-table](responsive-table/) · [scroll-progress](scroll-progress/) · [search-filter](search-filter/) · [search-results](search-results/) · [sticky-header](sticky-header/) · [sticky-sidebar](sticky-sidebar/) · [tabs](tabs/) · [testimonial](testimonial/) · [toast-notification](toast-notification/) · [tooltip](tooltip/)
+
+### Forms, account & shop-flow pages (15)
+
+[age-verification](age-verification/) · [cart](cart/) · [checkout](checkout/) · [contact](contact/) · [email-template](email-template/) · [form-validation](form-validation/) · [login](login/) · [newsletter-signup](newsletter-signup/) · [product-detail](product-detail/) · [signup](signup/) · [single-product](single-product/) · [thank-you](thank-you/) · [waitlist](waitlist/) · [wishlist](wishlist/) · [maintenance](maintenance/)
+
+### Events, greetings & coming soon (8)
+
+[coming-soon](coming-soon/) · [eid-greeting](eid-greeting/) · [event-invitation](event-invitation/) · [event-ticket](event-ticket/) · [new-year-2027](new-year-2027/) · [product-launch](product-launch/) · [webinar](webinar/) · [wedding-invitation](wedding-invitation/)
 ## Live demos
 
 | Demo | What it is | Live link | Screenshot |
